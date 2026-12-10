@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free online tools: word counter, age calculator, password generator, image compressor, percentage calculator and BMI calculator.">
+  <title>ToolMaster — Free Online Tools</title>
+  <style>
+    :root{--bg:#f5f7fb;--card:#fff;--ink:#172033;--muted:#667085;--brand:#315efb;--line:#e5e9f2;--good:#087443}
+    *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    header{background:linear-gradient(120deg,#1838a8,#5277ff);color:white;padding:34px 18px 28px;text-align:center}
+    header h1{margin:0 0 6px;font-size:clamp(30px,5vw,44px)}header p{margin:0;color:#e7ecff}
+    .wrap{max-width:1050px;margin:24px auto;padding:0 16px}
+    .search{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font-size:16px;margin-bottom:18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 4px 16px #1720330a}
+    .card h2{font-size:19px;margin:0 0 12px}.card p{color:var(--muted);font-size:14px;margin:0 0 14px}
+    label{display:block;font-size:14px;font-weight:600;margin:10px 0 5px}
+    input,textarea,select{width:100%;padding:11px 12px;border:1px solid #cfd6e4;border-radius:9px;font:inherit;background:white}
+    textarea{min-height:105px;resize:vertical}
+    button{border:0;border-radius:9px;background:var(--brand);color:white;padding:11px 15px;font-weight:700;cursor:pointer;margin-top:10px}
+    button:hover{filter:brightness(.94)}.result{margin-top:12px;padding:11px;background:#eef3ff;border-radius:9px;min-height:42px;overflow-wrap:anywhere}
+    .muted{color:var(--muted);font-size:13px}footer{text-align:center;color:var(--muted);padding:28px 12px;font-size:13px}
+    .hidden{display:none!important}.tag{display:inline-block;background:#e8f8ef;color:var(--good);font-size:12px;padding:3px 8px;border-radius:20px;margin-bottom:10px}
+  </style>
+</head>
+<body>
+<header>
+  <h1>ToolMaster</h1>
+  <p>Simple, useful and free online tools</p>
+</header>
+<main class="wrap">
+  <input id="search" class="search" type="search" placeholder="Search a tool..." aria-label="Search tools">
+  <section class="grid" id="tools">
+    <article class="card" data-name="word counter">
+      <span class="tag">Free tool</span><h2>Word Counter</h2><p>Count words, characters and sentences in your text.</p>
+      <label for="words">Your text</label><textarea id="words" placeholder="Type or paste your text here..."></textarea>
+      <div class="result" id="wordResult" aria-live="polite">Words: 0 · Characters: 0 · Sentences: 0</div>
+    </article>
+    <article class="card" data-name="age calculator">
+      <span class="tag">Free tool</span><h2>Age Calculator</h2><p>Calculate your age from your date of birth.</p>
+      <label for="birth">Date of birth</label><input id="birth" type="date">
+      <button onclick="calculateAge()">Calculate age</button><div class="result" id="ageResult" aria-live="polite">Your age will appear here.</div>
+    </article>
+    <article class="card" data-name="password generator">
+      <span class="tag">Free tool</span><h2>Password Generator</h2><p>Create a random password on your device.</p>
+      <label for="passLength">Password length</label><input id="passLength" type="number" min="8" max="64" value="16">
+      <button onclick="makePassword()">Generate password</button><div class="result" id="passResult" aria-live="polite">Your password will appear here.</div>
+      <button onclick="copyPassword()">Copy password</button>
+    </article>
+    <article class="card" data-name="image compressor">
+      <span class="tag">Free tool</span><h2>Image Compressor</h2><p>Compress a JPG, PNG or WebP image in your browser. Your image is not uploaded.</p>
+      <label for="imageFile">Choose image</label><input id="imageFile" type="file" accept="image/*">
+      <label for="quality">Image quality (for JPG/WebP)</label><input id="quality" type="range" min=".2" max=".95" step=".05" value=".75">
+      <button onclick="compressImage()">Compress image</button><div class="result" id="imageResult" aria-live="polite">Choose an image to begin.</div>
+    </article>
+    <article class="card" data-name="percentage calculator">
+      <span class="tag">Free tool</span><h2>Percentage Calculator</h2><p>Find what percentage one number is of another.</p>
+      <label for="part">First number</label><input id="part" type="number" placeholder="e.g. 25">
+      <label for="whole">Second number (total)</label><input id="whole" type="number" placeholder="e.g. 200">
+      <button onclick="calculatePercent()">Calculate percentage</button><div class="result" id="percentResult" aria-live="polite">Result will appear here.</div>
+    </article>
+    <article class="card" data-name="bmi calculator">
+      <span class="tag">Free tool</span><h2>BMI Calculator</h2><p>Estimate BMI using weight and height. This is a general screening calculation, not a diagnosis.</p>
+      <label for="weight">Weight (kg)</label><input id="weight" type="number" min="1" step=".1" placeholder="e.g. 65">
+      <label for="height">Height (cm)</label><input id="height" type="number" min="1" step=".1" placeholder="e.g. 170">
+      <button onclick="calculateBMI()">Calculate BMI</button><div class="result" id="bmiResult" aria-live="polite">Result will appear here.</div>
+    </article>
+  </section>
+</main>
+<footer>© <span id="year"></span> ToolMaster · Free tools for everyday tasks</footer>
+<script>
+  const $ = id => document.getElementById(id);
+  $('year').textContent = new Date().getFullYear();
+
+  $('words').addEventListener('input', () => {
+    const t = $('words').value.trim();
+    const words = t ? t.split(/\s+/).length : 0;
+    const chars = $('words').value.length;
+    const sentences = t ? (t.match(/[.!?]+(?=\s|$)/g) || []).length : 0;
+    $('wordResult').textContent = `Words: ${words} · Characters: ${chars} · Sentences: ${sentences}`;
+  });
+
+  function calculateAge(){
+    const value = $('birth').value;
+    if(!value){$('ageResult').textContent='Please choose your date of birth.';return;}
+    const dob = new Date(value+'T00:00:00'), today = new Date();
+    if(dob > today){$('ageResult').textContent='Date of birth cannot be in the future.';return;}
+    let years=today.getFullYear()-dob.getFullYear(), months=today.getMonth()-dob.getMonth(), days=today.getDate()-dob.getDate();
+    if(days<0){months--;days+=new Date(today.getFullYear(),today.getMonth(),0).getDate();}
+    if(months<0){years--;months+=12;}
+    $('ageResult').textContent=`You are ${years} years, ${months} months and ${days} days old.`;
+  }
+
+  function makePassword(){
+    const n=Number($('passLength').value);
+    if(!Number.isInteger(n)||n<8||n>64){$('passResult').textContent='Choose a length between 8 and 64.';return;}
+    const chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%&*?';
+    const bytes=new Uint32Array(n); crypto.getRandomValues(bytes);
+    $('passResult').textContent=Array.from(bytes,b=>chars[b%chars.length]).join('');
+  }
+  async function copyPassword(){
+    const value=$('passResult').textContent;
+    if(!value||value.startsWith('Your password')||value.startsWith('Choose'))return;
+    try{await navigator.clipboard.writeText(value);$('passResult').textContent=value+' (copied)';}
+    catch(e){$('passResult').textContent=value+' — select and copy manually.';}
+  }
+
+  function compressImage(){
+    const file=$('imageFile').files[0], out=$('imageResult');
+    if(!file){out.textContent='Please choose an image first.';return;}
+    if(!file.type.startsWith('image/')){out.textContent='Please choose a valid image.';return;}
+    const reader=new FileReader();
+    reader.onload=()=>{
+      const img=new Image();
+      img.onload=()=>{
+        const canvas=document.createElement('canvas');canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;
+        canvas.getContext('2d').drawImage(img,0,0);
+        const type=file.type==='image/png'?'image/png':'image/jpeg';
+        canvas.toBlob(blob=>{
+          if(!blob){out.textContent='Could not compress this image.';return;}
+          const url=URL.createObjectURL(blob), a=document.createElement('a');
+          a.href=url;a.download='compressed-'+(type==='image/png'?'image.png':'image.jpg');a.textContent='Download compressed image';
+          out.replaceChildren(document.createTextNode(`Original: ${(file.size/1024).toFixed(1)} KB · Compressed: ${(blob.size/1024).toFixed(1)} KB · `),a);
+        },type,Number($('quality').value));
+      };
+      img.onerror=()=>out.textContent='Could not read this image.';
+      img.src=reader.result;
+    };
+    reader.readAsDataURL(file);
+  }
+
+  function calculatePercent(){
+    const a=Number($('part').value), b=Number($('whole').value);
+    if($('part').value===''||$('whole').value===''||b===0){$('percentResult').textContent='Enter both numbers; the total must not be zero.';return;}
+    $('percentResult').textContent=`${((a/b)*100).toFixed(2)}%`;
+  }
+  function calculateBMI(){
+    const w=Number($('weight').value), h=Number($('height').value);
+    if(w<=0||h<=0||!w||!h){$('bmiResult').textContent='Enter a valid weight and height.';return;}
+    const bmi=w/((h/100)**2);
+    $('bmiResult').textContent=`Your BMI is ${bmi.toFixed(1)}. Adult BMI categories are general guidance only; ask a healthcare professional for personal interpretation.`;
+  }
+  $('search').addEventListener('input',e=>{
+    const q=e.target.value.toLowerCase();
+    document.querySelectorAll('#tools .card').forEach(card=>card.classList.toggle('hidden',!card.dataset.name.includes(q)));
+  });
+</script>
+</body>
+</html>
