@@ -1,1 +1,255 @@
-percentage-calculator.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Percentage Calculator Online | ToolMaster</title>
+
+<meta name="description" content="Calculate percentages quickly and easily with our free online Percentage Calculator.">
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  margin: 0;
+  padding: 20px;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #ddd;
+}
+
+h1, h2 {
+  color: #174ea6;
+}
+
+.calculator {
+  background: #eef4ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+input, button {
+  padding: 12px;
+  font-size: 16px;
+  margin: 8px 0;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+input {
+  border: 1px solid #aaa;
+  width: 100%;
+  max-width: 300px;
+}
+
+button {
+  background: #174ea6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #103b80;
+}
+
+.result {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 12px;
+  color: #174ea6;
+}
+
+.tool-box {
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+a {
+  color: #174ea6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Free Online Percentage Calculator</h1>
+
+<p>
+Calculate percentages quickly with our free Percentage
+Calculator. Find a percentage of a number, calculate
+what percentage one number is of another, and work out
+percentage increases or decreases.
+</p>
+
+<div class="calculator">
+
+<div class="tool-box">
+<h2>1. Find Percentage of a Number</h2>
+<p>Example: What is 20% of 200?</p>
+
+<input type="number" id="percent1" placeholder="Enter percentage">
+<input type="number" id="number1" placeholder="Enter number">
+
+<br>
+<button onclick="calculateFirst()">Calculate</button>
+
+<div class="result" id="result1"></div>
+</div>
+
+<div class="tool-box">
+<h2>2. What Percentage Is One Number of Another?</h2>
+<p>Example: 50 is what percentage of 200?</p>
+
+<input type="number" id="number2" placeholder="Enter first number">
+<input type="number" id="number3" placeholder="Enter total number">
+
+<br>
+<button onclick="calculateSecond()">Calculate</button>
+
+<div class="result" id="result2"></div>
+</div>
+
+<div class="tool-box">
+<h2>3. Percentage Increase or Decrease</h2>
+<p>Enter the original value and the new value.</p>
+
+<input type="number" id="oldValue" placeholder="Original value">
+<input type="number" id="newValue" placeholder="New value">
+
+<br>
+<button onclick="calculateChange()">Calculate</button>
+
+<div class="result" id="result3"></div>
+</div>
+
+</div>
+
+<h2>How to Use the Percentage Calculator</h2>
+
+<ol>
+<li>Choose the calculation you want to perform.</li>
+<li>Enter the required numbers.</li>
+<li>Click the Calculate button.</li>
+<li>Your result will appear instantly.</li>
+</ol>
+
+<h2>What Is a Percentage?</h2>
+
+<p>
+A percentage is a way of expressing a number as a
+fraction of 100. The symbol used for percentage is %.
+Percentages are commonly used for discounts, marks,
+prices, business calculations and everyday mathematics.
+</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>1. Is this Percentage Calculator free?</h3>
+<p>Yes, this calculator is free to use.</p>
+
+<h3>2. Can I calculate discounts?</h3>
+<p>Yes. You can use the first calculator to find the amount of a discount.</p>
+
+<h3>3. Can I calculate percentage increase?</h3>
+<p>Yes. Enter the original value and new value in the third calculator.</p>
+
+<h3>4. Does it work on mobile phones?</h3>
+<p>Yes, the calculator works on phones, tablets and computers.</p>
+
+<p><a href="index.html">Back to ToolMaster Home</a></p>
+
+</div>
+
+<script>
+
+function getNumber(id) {
+  return document.getElementById(id).value.trim();
+}
+
+function showNumber(value) {
+  return Number(value.toFixed(6));
+}
+
+function calculateFirst() {
+  const p = getNumber("percent1");
+  const n = getNumber("number1");
+  const result = document.getElementById("result1");
+
+  if (p === "" || n === "") {
+    result.textContent = "Please enter both numbers.";
+    return;
+  }
+
+  result.textContent =
+    p + "% of " + n + " = " +
+    showNumber(Number(p) * Number(n) / 100);
+}
+
+function calculateSecond() {
+  const a = getNumber("number2");
+  const b = getNumber("number3");
+  const result = document.getElementById("result2");
+
+  if (a === "" || b === "") {
+    result.textContent = "Please enter both numbers.";
+    return;
+  }
+
+  if (Number(b) === 0) {
+    result.textContent = "The total number cannot be zero.";
+    return;
+  }
+
+  result.textContent =
+    showNumber(Number(a) / Number(b) * 100) + "%";
+}
+
+function calculateChange() {
+  const oldVal = getNumber("oldValue");
+  const newVal = getNumber("newValue");
+  const result = document.getElementById("result3");
+
+  if (oldVal === "" || newVal === "") {
+    result.textContent = "Please enter both values.";
+    return;
+  }
+
+  if (Number(oldVal) === 0) {
+    result.textContent = "Original value cannot be zero.";
+    return;
+  }
+
+  const change =
+    ((Number(newVal) - Number(oldVal)) /
+    Math.abs(Number(oldVal))) * 100;
+
+  if (change > 0) {
+    result.textContent =
+      "Percentage Increase: " + showNumber(change) + "%";
+  } else if (change < 0) {
+    result.textContent =
+      "Percentage Decrease: " + showNumber(Math.abs(change)) + "%";
+  } else {
+    result.textContent = "No percentage change: 0%.";
+  }
+}
+
+</script>
+
+</body>
+</html>
