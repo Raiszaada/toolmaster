@@ -1,28 +1,37 @@
 
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
     <loc>https://raiszaada.github.io/toolmaster/</loc>
   </url>
+
   <url>
     <loc>https://raiszaada.github.io/toolmaster/about.html</loc>
   </url>
+
   <url>
     <loc>https://raiszaada.github.io/toolmaster/contact.html</loc>
   </url>
+
   <url>
     <loc>https://raiszaada.github.io/toolmaster/privacy.html</loc>
   </url>
+
   <url>
     <loc>https://raiszaada.github.io/toolmaster/disclaimer.html</loc>
   </url>
+
   <url>
     <loc>https://raiszaada.github.io/toolmaster/word-counter.html</loc>
   </url>
+
   <url>
     <loc>https://raiszaada.github.io/toolmaster/age-calculator.html</loc>
   </url>
+
   <url>
     <loc>https://raiszaada.github.io/toolmaster/percentage-calculator.html</loc>
-    <a href="percentage-calculator.html">Percentage Calculator</a> |
   </url>
+
 </urlset>
