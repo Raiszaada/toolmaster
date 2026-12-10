@@ -1,18 +1,16 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us - ToolMaster</title>
-  <meta name="description" content="Learn about ToolMaster and our free online tools.">
+  <title>About Us | ToolMaster</title>
 </head>
 <body>
   <h1>About ToolMaster</h1>
 
-  <p>Welcome to ToolMaster!</p>
+  <p>Welcome to ToolMaster, your destination for free and useful online tools.</p>
 
-  <p>ToolMaster provides simple and free online tools to make everyday tasks easier.</p>
+  <p>Our mission is to make everyday tasks easier, faster and more convenient.</p>
 
   <h2>Our Tools</h2>
   <ul>
@@ -24,8 +22,21 @@
     <li>BMI Calculator</li>
   </ul>
 
-  <p>Our goal is to provide easy-to-use tools that save your time.</p>
+  <h2>Our Mission</h2>
+  <p>We aim to provide simple and easy-to-use tools for everyone.</p>
+
+  <h2>Contact Us</h2>
+  <p>For questions and suggestions, visit our
+    <a href="contact.html">Contact Us</a> page.
+  </p>
 
   <p><a href="index.html">Back to Home</a></p>
+
+  <hr>
+  <a href="about.html">About Us</a> |
+  <a href="contact.html">Contact Us</a> |
+  <a href="privacy.html">Privacy Policy</a> |
+  <a href="disclaimer.html">Disclaimer</a>
+
 </body>
 </html>
