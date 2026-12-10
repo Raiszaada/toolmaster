@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Age Calculator - Calculate Your Exact Age | ToolMaster</title>
+  <meta name="description" content="Calculate your exact age in years, months and days with our free online Age Calculator. Simple, fast and easy to use.">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      margin: 0;
+      padding: 20px;
+      color: #222;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 750px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px #ddd;
+    }
+    h1, h2 { color: #174ea6; }
+    .calculator {
+      background: #eef4ff;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+    input, button {
+      padding: 12px;
+      font-size: 16px;
+      margin: 8px 0;
+      border-radius: 6px;
+    }
+    input { border: 1px solid #aaa; }
+    button {
+      background: #174ea6;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    button:hover { background: #103b80; }
+    #result {
+      font-weight: bold;
+      font-size: 18px;
+      margin-top: 15px;
+      color: #174ea6;
+    }
+    a { color: #174ea6; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Free Online Age Calculator</h1>
+
+    <p>
+      Use our free Age Calculator to find your exact age in
+      years, months and days. Simply enter your date of birth
+      and calculate your age instantly.
+    </p>
+
+    <div class="calculator">
+      <h2>Calculate Your Age</h2>
+      <label for="dob">Enter Your Date of Birth:</label><br>
+      <input type="date" id="dob">
+      <br>
+      <button onclick="calculateAge()">Calculate Age</button>
+      <div id="result" aria-live="polite"></div>
+    </div>
+
+    <h2>How to Use the Age Calculator</h2>
+    <ol>
+      <li>Select your date of birth.</li>
+      <li>Click the Calculate Age button.</li>
+      <li>Your exact age will appear on the screen.</li>
+    </ol>
+
+    <h2>Why Use an Age Calculator?</h2>
+    <p>
+      An age calculator helps you find your current age quickly.
+      You can use it for personal records, filling out forms,
+      checking birthdays and other everyday needs.
+    </p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. Is this Age Calculator free?</h3>
+    <p>Yes, this online Age Calculator is completely free to use.</p>
+
+    <h3>2. Does it calculate age in months and days?</h3>
+    <p>Yes, it shows your age in years, months and days.</p>
+
+    <h3>3. Can I use it on my mobile phone?</h3>
+    <p>Yes, this calculator works on mobile phones, tablets and computers.</p>
+
+    <h3>4. Is my date of birth saved?</h3>
+    <p>No. This calculator works directly in your browser and does not send your date of birth to a server.</p>
+
+    <p><a href="index.html">Back to ToolMaster Home</a></p>
+  </div>
+
+  <script>
+    function calculateAge() {
+      const dobValue = document.getElementById("dob").value;
+      const result = document.getElementById("result");
+
+      if (!dobValue) {
+        result.textContent = "Please select your date of birth.";
+        return;
+      }
+
+      const dob = new Date(dobValue + "T00:00:00");
+      const today = new Date();
+      today.setHours(0, 0, 0, 0);
+
+      if (dob > today) {
+        result.textContent = "Date of birth cannot be in the future.";
+        return;
+      }
+
+      let years = today.getFullYear() - dob.getFullYear();
+      let months = today.getMonth() - dob.getMonth();
+      let days = today.getDate() - dob.getDate();
+
+      if (days < 0) {
+        months--;
+        const previousMonth = new Date(
+          today.getFullYear(), today.getMonth(), 0
+        );
+        days += previousMonth.getDate();
+      }
+
+      if (months < 0) {
+        years--;
+        months += 12;
+      }
+
+      result.textContent =
+        "Your Age: " + years + " Years, " +
+        months + " Months, " + days + " Days";
+    }
+  </script>
+</body>
+</html>
