@@ -1,3 +1,4 @@
+
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://raiszaada.github.io/toolmaster/</loc>
@@ -13,5 +14,8 @@
   </url>
   <url>
     <loc>https://raiszaada.github.io/toolmaster/disclaimer.html</loc>
+  </url>
+  <url>
+    <loc>https://raiszaada.github.io/toolmaster/word-counter.html</loc>
   </url>
 </urlset>
