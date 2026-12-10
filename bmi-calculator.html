@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BMI Calculator - ToolMaster</title>
+<meta name="description" content="Calculate your Body Mass Index (BMI) for free with ToolMaster.">
+<style>
+* { box-sizing: border-box; }
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+.container {
+  max-width: 450px;
+  margin: 35px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #ddd;
+}
+h1 { color: #2563eb; }
+input, select {
+  width: 90%;
+  padding: 13px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  margin: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+#result {
+  background: #eff6ff;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+a { color: #2563eb; }
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>BMI Calculator</h1>
+<p>Calculate your Body Mass Index easily.</p>
+
+<label for="weight">Weight (kg)</label>
+<input type="number" id="weight" placeholder="Enter your weight">
+
+<label for="height">Height (cm)</label>
+<input type="number" id="height" placeholder="Enter your height">
+
+<br>
+<button onclick="calculateBMI()">Calculate BMI</button>
+
+<div id="result">
+Your BMI result will appear here.
+</div>
+
+<p><a href="index.html">Back to Home</a></p>
+</div>
+
+<script>
+function calculateBMI() {
+  const weight = Number(document.getElementById("weight").value);
+  const height = Number(document.getElementById("height").value);
+  const result = document.getElementById("result");
+
+  if (!Number.isFinite(weight) || !Number.isFinite(height) ||
+      weight <= 0 || height <= 0 || height > 300 || weight > 500) {
+    result.textContent = "Please enter a valid weight and height.";
+    return;
+  }
+
+  const heightMeters = height / 100;
+  const bmi = weight / (heightMeters * heightMeters);
+
+  let category = "";
+
+  if (bmi < 18.5) {
+    category = "Underweight";
+  } else if (bmi < 25) {
+    category = "Normal weight";
+  } else if (bmi < 30) {
+    category = "Overweight";
+  } else {
+    category = "Obesity range";
+  }
+
+  result.innerHTML =
+    "<h2>Your BMI: " + bmi.toFixed(1) + "</h2>" +
+    "<p>Category: <strong>" + category + "</strong></p>" +
+    "<small>For adults, BMI is a screening measure, not a diagnosis.</small>";
+}
+</script>
+
+</body>
+</html>
