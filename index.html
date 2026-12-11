@@ -2,223 +2,329 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Online Tools – Word, Age, BMI & More | ToolMaster</title>
-<meta name="description" content="Use free online tools at ToolMaster: word counter, age calculator, percentage calculator, password generator, image compressor and BMI calculator.">
-<link rel="canonical" href="https://raiszaada.github.io/toolmaster/">
-  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  color: #333;
-  line-height: 1.7;
-}
-header {
-  background: #2563eb;
-  color: white;
-  text-align: center;
-  padding: 35px 15px;
-}
-header h1 { font-size: 36px; }
-header p { margin-top: 5px; }
-nav {
-  background: #1e40af;
-  padding: 13px;
-  text-align: center;
-}
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 7px 12px;
-  display: inline-block;
-}
-nav a:hover { text-decoration: underline; }
-.hero {
-  text-align: center;
-  padding: 55px 20px;
-  background: white;
-}
-.hero h2 {
-  color: #1e40af;
-  font-size: 30px;
-  margin-bottom: 12px;
-}
-.hero p {
-  max-width: 700px;
-  margin: auto;
-}
-.section-title {
-  text-align: center;
-  color: #1e40af;
-  margin: 35px 10px 20px;
-  font-size: 27px;
-}
-.tools {
-  max-width: 1100px;
-  margin: auto;
-  padding: 15px 20px 35px;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 22px;
-}
-.card {
-  background: white;
-  padding: 25px;
-  text-align: center;
-  border-radius: 12px;
-  box-shadow: 0 3px 12px rgba(0,0,0,.08);
-}
-.card h3 { color: #2563eb; margin-bottom: 10px; }
-.card p { margin-bottom: 18px; }
-.card a, .hero-button {
-  display: inline-block;
-  background: #2563eb;
-  color: white;
-  text-decoration: none;
-  padding: 10px 22px;
-  border-radius: 6px;
-}
-.card a:hover, .hero-button:hover { background: #1e40af; }
-.content {
-  max-width: 900px;
-  margin: 20px auto;
-  padding: 30px 22px;
-  background: white;
-  border-radius: 10px;
-}
-.content h2 { color: #2563eb; margin-bottom: 12px; }
-.content h3 { margin-top: 18px; }
-.content p { margin-bottom: 12px; }
-footer {
-  background: #1e293b;
-  color: white;
-  text-align: center;
-  padding: 30px 15px;
-  margin-top: 35px;
-}
-footer a {
-  color: white;
-  text-decoration: none;
-  margin: 6px 9px;
-  display: inline-block;
-}
-footer a:hover { text-decoration: underline; }
-footer p { margin-top: 15px; }
-@media(max-width:600px) {
-  header h1 { font-size: 29px; }
-  .hero h2 { font-size: 25px; }
-}
-</style>
+  <title>Free Online Tools – Word Counter, Age & BMI Calculator | ToolMaster</title>
+
+  <meta name="description" content="Explore free online tools at ToolMaster. Count words, calculate age and percentages, generate strong passwords, compress images and calculate BMI.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="ToolMaster">
+  <meta name="theme-color" content="#14213d">
+
+  <link rel="canonical" href="https://raiszaada.github.io/toolmaster/">
+
+  <!-- Open Graph: Facebook and Pinterest sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolMaster">
+  <meta property="og:title" content="Free Online Tools | ToolMaster">
+  <meta property="og:description" content="Use free online tools for word counting, age calculation, percentages, password generation, image compression and BMI.">
+  <meta property="og:url" content="https://raiszaada.github.io/toolmaster/">
+
+  <!-- X / Twitter sharing -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Online Tools | ToolMaster">
+  <meta name="twitter:description" content="Try ToolMaster's free online calculators and useful everyday tools.">
+
+  <!-- Structured data for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ToolMaster",
+    "url": "https://raiszaada.github.io/toolmaster/",
+    "description": "Free online tools for word counting, age calculation, percentage calculation, password generation, image compression and BMI calculation."
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #14213d;
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+    }
+
+    header h1 {
+      font-size: 36px;
+    }
+
+    header p {
+      margin-top: 5px;
+    }
+
+    nav {
+      background: #0f766e;
+      padding: 13px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 7px 12px;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #f59e0b;
+      outline-offset: 3px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 55px 20px;
+      background: white;
+    }
+
+    .hero h2 {
+      color: #14213d;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #14213d;
+      margin: 35px 10px 20px;
+      font-size: 27px;
+    }
+
+    .tools {
+      max-width: 1100px;
+      margin: auto;
+      padding: 15px 20px 35px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      text-align: center;
+      border-radius: 12px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.08);
+    }
+
+    .card h3 {
+      color: #0f766e;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      margin-bottom: 18px;
+    }
+
+    .card a, .hero-button {
+      display: inline-block;
+      background: #0f766e;
+      color: white;
+      text-decoration: none;
+      padding: 10px 22px;
+      border-radius: 6px;
+    }
+
+    .card a:hover, .hero-button:hover {
+      background: #115e59;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 30px 22px;
+      background: white;
+      border-radius: 10px;
+    }
+
+    .content h2 {
+      color: #14213d;
+      margin-bottom: 12px;
+    }
+
+    .content h3 {
+      margin-top: 18px;
+    }
+
+    .content p {
+      margin-bottom: 12px;
+    }
+
+    footer {
+      background: #14213d;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+      margin-top: 35px;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      margin: 6px 9px;
+      display: inline-block;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    footer p {
+      margin-top: 15px;
+    }
+
+    @media(max-width:600px) {
+      header h1 {
+        font-size: 29px;
+      }
+
+      .hero h2 {
+        font-size: 25px;
+      }
+
+      .content {
+        margin: 15px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
 <header>
-  <h1>ToolMaster</h1>
-  <p>Free Online Tools for Everyday Use</p>
+  <h1>Free Online Tools – ToolMaster</h1>
+  <p>Free Word Counter, Age Calculator, BMI Calculator and More</p>
 </header>
 
-<nav>
+<nav aria-label="Main navigation">
   <a href="index.html">Home</a>
   <a href="#tools">Our Tools</a>
   <a href="#about">About</a>
   <a href="contact.html">Contact</a>
 </nav>
 
-<section class="hero">
-  <h2>Welcome to ToolMaster</h2>
-  <p>
-    Make your everyday tasks easier with our free online tools.
-    Calculate, create, compress and get results quickly.
-    No installation required.
-  </p>
-  <br>
-  <a class="hero-button" href="#tools">Explore Our Tools</a>
-</section>
+<main>
 
-<h2 class="section-title" id="tools">Our Free Online Tools</h2>
+  <section class="hero">
+    <h2>Welcome to ToolMaster</h2>
+    <p>
+      Make your everyday tasks easier with our free online tools.
+      Count words, calculate age and percentages, generate passwords,
+      compress images and calculate BMI. Use our tools directly in
+      your browser without installing software.
+    </p>
+    <br>
+    <a class="hero-button" href="#tools">Explore Our Tools</a>
+  </section>
 
-<section class="tools">
+  <h2 class="section-title" id="tools">Our Free Online Tools</h2>
 
-  <div class="card">
-    <h3>Word Counter</h3>
-    <p>Count words, characters and text quickly and easily.</p>
-    <a href="word-counter.html">Use Word Counter</a>
-  </div>
+  <section class="tools" aria-label="Available online tools">
 
-  <div class="card">
-    <h3>Age Calculator</h3>
-    <p>Calculate your exact age in years, months and days.</p>
-    <a href="age-calculator.html">Calculate Age</a>
-  </div>
+    <div class="card">
+      <h3>Free Word Counter</h3>
+      <p>Count words, characters and text quickly and easily.</p>
+      <a href="word-counter.html">Use Word Counter</a>
+    </div>
 
-  <div class="card">
-    <h3>Percentage Calculator</h3>
-    <p>Calculate percentages with simple and useful options.</p>
-    <a href="percentage-calculator.html">Calculate Percentage</a>
-  </div>
+    <div class="card">
+      <h3>Age Calculator</h3>
+      <p>Calculate your exact age in years, months and days.</p>
+      <a href="age-calculator.html">Calculate Age</a>
+    </div>
 
-  <div class="card">
-    <h3>Password Generator</h3>
-    <p>Create strong random passwords for your accounts.</p>
-    <a href="password-generator.html">Generate Password</a>
-  </div>
+    <div class="card">
+      <h3>Percentage Calculator</h3>
+      <p>Calculate percentages with simple and useful options.</p>
+      <a href="percentage-calculator.html">Calculate Percentage</a>
+    </div>
 
-  <div class="card">
-    <h3>Image Compressor</h3>
-    <p>Reduce image file size and download compressed images.</p>
-    <a href="image-compressor.html">Compress Image</a>
-  </div>
+    <div class="card">
+      <h3>Password Generator</h3>
+      <p>Create strong random passwords for your accounts.</p>
+      <a href="password-generator.html">Generate Password</a>
+    </div>
 
-  <div class="card">
-    <h3>BMI Calculator</h3>
-    <p>Calculate your Body Mass Index using height and weight.</p>
-    <a href="bmi-calculator.html">Calculate BMI</a>
-  </div>
+    <div class="card">
+      <h3>Image Compressor</h3>
+      <p>Reduce image file size and download compressed images.</p>
+      <a href="image-compressor.html">Compress Image</a>
+    </div>
 
-</section>
+    <div class="card">
+      <h3>BMI Calculator</h3>
+      <p>Calculate your Body Mass Index using height and weight.</p>
+      <a href="bmi-calculator.html">Calculate BMI</a>
+    </div>
 
-<section class="content" id="about">
-  <h2>About ToolMaster</h2>
-  <p>
-    ToolMaster is a free online tools website designed to make
-    everyday tasks simple and convenient. Our goal is to provide
-    easy-to-use tools that work directly in your browser.
-  </p>
-  <p>
-    You can count words, calculate age and percentages, generate
-    passwords, compress images and calculate BMI without installing
-    additional software.
-  </p>
-</section>
+  </section>
 
-<section class="content">
-  <h2>How to Use ToolMaster</h2>
-  <p>1. Browse the tools available on our homepage.</p>
-  <p>2. Select the tool you want to use.</p>
-  <p>3. Enter the required information.</p>
-  <p>4. Click the relevant button to get your result.</p>
-</section>
+  <section class="content" id="about">
+    <h2>About ToolMaster</h2>
+    <p>
+      ToolMaster is a free online tools website designed to make
+      everyday tasks simple and convenient. Our goal is to provide
+      easy-to-use tools that work directly in your browser.
+    </p>
+    <p>
+      You can count words, calculate age and percentages, generate
+      passwords, compress images and calculate BMI without installing
+      additional software.
+    </p>
+  </section>
 
-<section class="content">
-  <h2>Frequently Asked Questions</h2>
+  <section class="content">
+    <h2>How to Use ToolMaster</h2>
+    <p>1. Browse the tools available on our homepage.</p>
+    <p>2. Select the tool you want to use.</p>
+    <p>3. Enter the required information.</p>
+    <p>4. Click the relevant button to get your result.</p>
+  </section>
 
-  <h3>Are ToolMaster tools free?</h3>
-  <p>Yes. The tools listed on our website are free to use.</p>
+  <section class="content">
+    <h2>Frequently Asked Questions</h2>
 
-  <h3>Do I need to install an application?</h3>
-  <p>No. You can use our tools directly in your web browser.</p>
+    <h3>Are ToolMaster tools free?</h3>
+    <p>Yes. The tools listed on our website are free to use.</p>
 
-  <h3>Can I use ToolMaster on my mobile phone?</h3>
-  <p>Yes. Our website is designed to work on mobile phones, tablets and computers.</p>
+    <h3>Do I need to install an application?</h3>
+    <p>No. You can use our tools directly in your web browser.</p>
 
-  <h3>How can I contact ToolMaster?</h3>
-  <p>Visit our Contact Us page to get in touch with us.</p>
-</section>
+    <h3>Can I use ToolMaster on my mobile phone?</h3>
+    <p>Yes. Our website is designed to work on mobile phones, tablets and computers.</p>
+
+    <h3>How can I contact ToolMaster?</h3>
+    <p>Visit our <a href="contact.html">Contact Us page</a> to get in touch with us.</p>
+  </section>
+
+</main>
 
 <footer>
   <h3>ToolMaster</h3>
@@ -236,5 +342,4 @@ footer p { margin-top: 15px; }
 </footer>
 
 </body>
-      </html>
-  
+</html>
