@@ -2,90 +2,429 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BMI Calculator - ToolMaster</title>
-<meta name="description" content="Calculate your Body Mass Index (BMI) for free with ToolMaster.">
-<style>
-* { box-sizing: border-box; }
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  margin: 0;
-  padding: 20px;
-  text-align: center;
-}
-.container {
-  max-width: 450px;
-  margin: 35px auto;
-  padding: 25px;
-  background: white;
-  border-radius: 12px;
-  box-shadow: 0 2px 12px #ddd;
-}
-h1 { color: #2563eb; }
-input, select {
-  width: 90%;
-  padding: 13px;
-  margin: 10px 0;
-  border: 1px solid #ccc;
-  border-radius: 6px;
-  font-size: 16px;
-}
-button {
-  background: #2563eb;
-  color: white;
-  border: none;
-  padding: 13px 22px;
-  margin: 12px;
-  border-radius: 6px;
-  cursor: pointer;
-  font-size: 16px;
-}
-#result {
-  background: #eff6ff;
-  padding: 15px;
-  margin-top: 15px;
-  border-radius: 8px;
-}
-a { color: #2563eb; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Free BMI Calculator – Calculate Body Mass Index | ToolMaster</title>
+
+  <meta name="description" content="Calculate your BMI online for free with ToolMaster. Enter your weight and height in centimeters or feet and inches to calculate your Body Mass Index.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="ToolMaster">
+  <meta name="theme-color" content="#14213d">
+
+  <link rel="canonical" href="https://raiszaada.github.io/toolmaster/bmi-calculator.html">
+
+  <!-- Facebook and Pinterest sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ToolMaster">
+  <meta property="og:title" content="Free Online BMI Calculator | ToolMaster">
+  <meta property="og:description" content="Calculate your Body Mass Index for free. Enter weight and height in cm or feet and inches using ToolMaster's easy BMI calculator.">
+  <meta property="og:url" content="https://raiszaada.github.io/toolmaster/bmi-calculator.html">
+
+  <!-- X / Twitter sharing -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free BMI Calculator | ToolMaster">
+  <meta name="twitter:description" content="Calculate your BMI online using centimeters or feet and inches. Free and easy to use.">
+
+  <!-- Google structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ToolMaster BMI Calculator",
+    "url": "https://raiszaada.github.io/toolmaster/bmi-calculator.html",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Any",
+    "description": "A free online BMI calculator that calculates Body Mass Index using weight in kilograms and height in centimeters or feet and inches.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      margin: 0;
+      padding: 20px;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 500px;
+      margin: 35px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px #ddd;
+    }
+
+    h1 {
+      color: #14213d;
+      text-align: center;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 13px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      background: white;
+    }
+
+    button {
+      background: #0f766e;
+      color: white;
+      border: none;
+      padding: 13px 22px;
+      margin: 15px 0;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    button:hover {
+      background: #115e59;
+    }
+
+    #result {
+      background: #eff6ff;
+      padding: 15px;
+      margin-top: 15px;
+      border-radius: 8px;
+      text-align: center;
+      overflow-wrap: anywhere;
+    }
+
+    .height-fields {
+      display: flex;
+      gap: 10px;
+    }
+
+    .height-fields > div {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .info {
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 25px;
+      background: white;
+      border-radius: 10px;
+    }
+
+    .info h2 {
+      color: #14213d;
+      margin-bottom: 10px;
+    }
+
+    .info h3 {
+      margin-top: 18px;
+      color: #0f766e;
+    }
+
+    .info p {
+      margin-bottom: 12px;
+    }
+
+    a {
+      color: #0f766e;
+    }
+
+    .back-home {
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    @media(max-width: 500px) {
+      body {
+        padding: 12px;
+      }
+
+      .container {
+        padding: 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<div class="container">
-<h1>BMI Calculator</h1>
-<p>Calculate your Body Mass Index easily.</p>
+<main>
 
-<label for="weight">Weight (kg)</label>
-<input type="number" id="weight" placeholder="Enter your weight">
+  <div class="container">
 
-<label for="height">Height (cm)</label>
-<input type="number" id="height" placeholder="Enter your height">
+    <h1>BMI Calculator</h1>
 
-<br>
-<button onclick="calculateBMI()">Calculate BMI</button>
+    <p class="intro">
+      Calculate your Body Mass Index (BMI) easily using your weight
+      and height. Choose centimeters or feet and inches.
+    </p>
 
-<div id="result">
-Your BMI result will appear here.
-</div>
+    <label for="weight">Weight (kg)</label>
+    <input
+      type="number"
+      id="weight"
+      placeholder="Enter your weight in kg"
+      min="1"
+      max="500"
+      step="any"
+      inputmode="decimal"
+    >
 
-<p><a href="index.html">Back to Home</a></p>
-</div>
+    <label for="heightUnit">Choose Height Unit</label>
+    <select id="heightUnit">
+      <option value="cm">Centimeters (cm)</option>
+      <option value="ft">Feet and Inches (ft/in)</option>
+    </select>
+
+    <div id="cmField">
+      <label for="heightCm">Height (cm)</label>
+      <input
+        type="number"
+        id="heightCm"
+        placeholder="Example: 175"
+        min="1"
+        max="300"
+        step="any"
+        inputmode="decimal"
+      >
+    </div>
+
+    <div id="ftField" hidden>
+      <div class="height-fields">
+
+        <div>
+          <label for="heightFt">Feet</label>
+          <input
+            type="number"
+            id="heightFt"
+            placeholder="Example: 5"
+            min="0"
+            max="9"
+            step="1"
+            inputmode="numeric"
+          >
+        </div>
+
+        <div>
+          <label for="heightIn">Inches</label>
+          <input
+            type="number"
+            id="heightIn"
+            placeholder="Example: 9"
+            min="0"
+            max="11.99"
+            step="any"
+            inputmode="decimal"
+          >
+        </div>
+
+      </div>
+    </div>
+
+    <button type="button" onclick="calculateBMI()">
+      Calculate BMI
+    </button>
+
+    <div id="result" aria-live="polite" role="status">
+      Your BMI result will appear here.
+    </div>
+
+    <p class="back-home">
+      <a href="index.html">Back to Home</a>
+    </p>
+
+  </div>
+
+  <section class="info">
+
+    <h2>What Is BMI?</h2>
+
+    <p>
+      BMI stands for Body Mass Index. It is a measurement that uses
+      a person's weight and height to estimate whether their weight
+      falls within a particular range.
+    </p>
+
+    <p>
+      This free BMI calculator helps you calculate your BMI using
+      weight in kilograms and height in centimeters or feet and inches.
+    </p>
+
+    <h2>How to Calculate BMI</h2>
+
+    <p>
+      BMI is calculated by dividing weight in kilograms by height
+      in meters squared.
+    </p>
+
+    <p><strong>Formula:</strong> BMI = Weight (kg) ÷ Height (m)²</p>
+
+    <h2>How to Use This BMI Calculator</h2>
+
+    <p>1. Enter your weight in kilograms.</p>
+    <p>2. Select centimeters or feet and inches.</p>
+    <p>3. Enter your height.</p>
+    <p>4. Click the Calculate BMI button.</p>
+    <p>5. Your BMI result and category will appear on the screen.</p>
+
+    <h2>BMI Categories for Adults</h2>
+
+    <p><strong>Below 18.5:</strong> Underweight</p>
+    <p><strong>18.5 to 24.9:</strong> Normal weight</p>
+    <p><strong>25 to 29.9:</strong> Overweight</p>
+    <p><strong>30 or above:</strong> Obesity range</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Is this BMI calculator free?</h3>
+    <p>
+      Yes. You can use the ToolMaster BMI calculator for free.
+    </p>
+
+    <h3>Can I calculate BMI using feet and inches?</h3>
+    <p>
+      Yes. Select Feet and Inches and enter your height in both fields.
+    </p>
+
+    <h3>Can I use centimeters to calculate BMI?</h3>
+    <p>
+      Yes. Select Centimeters (cm) and enter your height in centimeters.
+    </p>
+
+    <h3>What is a normal BMI for adults?</h3>
+    <p>
+      A BMI between 18.5 and 24.9 is generally considered the normal
+      weight range for adults.
+    </p>
+
+    <h3>Does BMI give a complete picture of health?</h3>
+    <p>
+      No. BMI is a screening measure, not a medical diagnosis.
+      It does not directly measure body fat or distinguish muscle
+      from fat. A healthcare professional can help interpret your result.
+    </p>
+
+    <h3>Is this calculator suitable for children?</h3>
+    <p>
+      This calculator uses adult BMI categories. Children and teenagers
+      need age- and sex-specific BMI interpretation.
+    </p>
+
+    <h2>Explore More Free Tools</h2>
+
+    <p>
+      Try our other free tools:
+      <a href="word-counter.html">Word Counter</a>,
+      <a href="age-calculator.html">Age Calculator</a>,
+      <a href="percentage-calculator.html">Percentage Calculator</a>,
+      <a href="password-generator.html">Password Generator</a> and
+      <a href="image-compressor.html">Image Compressor</a>.
+    </p>
+
+  </section>
+
+</main>
 
 <script>
+const heightUnit = document.getElementById("heightUnit");
+const cmField = document.getElementById("cmField");
+const ftField = document.getElementById("ftField");
+
+heightUnit.addEventListener("change", function() {
+  const useFeet = this.value === "ft";
+
+  cmField.hidden = useFeet;
+  ftField.hidden = !useFeet;
+
+  document.getElementById("result").textContent =
+    "Your BMI result will appear here.";
+});
+
 function calculateBMI() {
+
   const weight = Number(document.getElementById("weight").value);
-  const height = Number(document.getElementById("height").value);
   const result = document.getElementById("result");
 
-  if (!Number.isFinite(weight) || !Number.isFinite(height) ||
-      weight <= 0 || height <= 0 || height > 300 || weight > 500) {
-    result.textContent = "Please enter a valid weight and height.";
+  if (!Number.isFinite(weight) || weight <= 0 || weight > 500) {
+    result.textContent = "Please enter a valid weight between 1 and 500 kg.";
     return;
   }
 
-  const heightMeters = height / 100;
+  let heightMeters = 0;
+
+  if (heightUnit.value === "cm") {
+
+    const heightCm = Number(document.getElementById("heightCm").value);
+
+    if (
+      !Number.isFinite(heightCm) ||
+      heightCm <= 0 ||
+      heightCm > 300
+    ) {
+      result.textContent = "Please enter a valid height in centimeters.";
+      return;
+    }
+
+    heightMeters = heightCm / 100;
+
+  } else {
+
+    const feetInput = document.getElementById("heightFt").value;
+    const inchesInput = document.getElementById("heightIn").value;
+
+    const feet = feetInput === "" ? 0 : Number(feetInput);
+    const inches = inchesInput === "" ? 0 : Number(inchesInput);
+
+    if (
+      !Number.isFinite(feet) ||
+      !Number.isFinite(inches) ||
+      feet < 0 ||
+      feet > 9 ||
+      inches < 0 ||
+      inches >= 12 ||
+      (feet === 0 && inches === 0)
+    ) {
+      result.textContent = "Please enter valid feet and inches. Inches must be less than 12.";
+      return;
+    }
+
+    const totalInches = (feet * 12) + inches;
+
+    if (totalInches > 118.11) {
+      result.textContent = "Please enter a realistic valid height.";
+      return;
+    }
+
+    heightMeters = totalInches * 0.0254;
+  }
+
   const bmi = weight / (heightMeters * heightMeters);
 
   let category = "";
@@ -100,10 +439,19 @@ function calculateBMI() {
     category = "Obesity range";
   }
 
-  result.innerHTML =
-    "<h2>Your BMI: " + bmi.toFixed(1) + "</h2>" +
-    "<p>Category: <strong>" + category + "</strong></p>" +
-    "<small>For adults, BMI is a screening measure, not a diagnosis.</small>";
+  result.replaceChildren();
+
+  const heading = document.createElement("h2");
+  heading.textContent = "Your BMI: " + bmi.toFixed(1);
+
+  const categoryText = document.createElement("p");
+  categoryText.textContent = "Category: " + category;
+
+  const note = document.createElement("small");
+  note.textContent =
+    "Adult BMI is a screening measure, not a medical diagnosis.";
+
+  result.append(heading, categoryText, note);
 }
 </script>
 
