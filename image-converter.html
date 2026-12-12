@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Free Image & PDF Converter Online | ToolMaster</title>
+  <meta name="description" content="Convert images to PNG, JPG and WEBP formats or turn PDF pages into images for free. Fast, easy and private browser-based image and PDF converter.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="ToolMaster">
+  <meta name="theme-color" content="#14213d">
+  <link rel="canonical" href="https://raiszaada.github.io/toolmaster/image-converter.html">
+
+  <meta property="og:title" content="Free Image & PDF Converter | ToolMaster">
+  <meta property="og:description" content="Convert images between popular formats and convert PDF pages into images for free.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://raiszaada.github.io/toolmaster/image-converter.html">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Image & PDF Converter | ToolMaster">
+  <meta name="twitter:description" content="Free online image and PDF converter.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ToolMaster Image and PDF Converter",
+    "url": "https://raiszaada.github.io/toolmaster/image-converter.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "Convert images to PNG, JPG and WEBP formats and convert PDF pages into images."
+  }
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #253047;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #14213d;
+      color: white;
+      padding: 18px 20px;
+    }
+
+    .header-inner {
+      max-width: 1050px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      color: white;
+      text-decoration: none;
+      font-size: 23px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #7dd3c7;
+    }
+
+    .container {
+      max-width: 950px;
+      margin: 30px auto;
+      padding: 0 16px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 30px 10px;
+    }
+
+    h1 {
+      color: #14213d;
+      font-size: 34px;
+      line-height: 1.25;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 12px auto;
+      color: #596579;
+    }
+
+    .tool-box {
+      background: white;
+      padding: 25px;
+      margin: 24px 0;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px rgba(20, 33, 61, 0.07);
+    }
+
+    h2 {
+      color: #14213d;
+      margin-top: 0;
+    }
+
+    .upload-area {
+      border: 2px dashed #0f766e;
+      border-radius: 12px;
+      padding: 28px 15px;
+      text-align: center;
+      background: #f5fbfa;
+      margin: 18px 0;
+    }
+
+    input[type="file"] {
+      display: block;
+      max-width: 100%;
+      margin: 12px auto;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 15px 0 6px;
+    }
+
+    select {
+      width: 100%;
+      max-width: 350px;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 15px;
+      background: white;
+    }
+
+    button {
+      background: #0f766e;
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background: #115e59;
+    }
+
+    button:disabled {
+      background: #94a3b8;
+      cursor: not-allowed;
+    }
+
+    .download-link {
+      display: inline-block;
+      background: #14213d;
+      color: white;
+      padding: 9px 15px;
+      border-radius: 7px;
+      text-decoration: none;
+      margin: 8px 8px 8px 0;
+      font-size: 14px;
+    }
+
+    .download-link:hover {
+      background: #263b63;
+    }
+
+    .status {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 7px;
+      background: #f1f5f9;
+      overflow-wrap: anywhere;
+    }
+
+    .preview {
+      max-width: 100%;
+      max-height: 300px;
+      display: block;
+      margin: 18px auto;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .result-item {
+      border-top: 1px solid #e2e8f0;
+      padding: 12px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .note {
+      background: #eef6ff;
+      border-left: 4px solid #0f766e;
+      padding: 12px 15px;
+      border-radius: 5px;
+      margin: 15px 0;
+    }
+
+    .content-section {
+      background: white;
+      padding: 23px;
+      margin: 22px 0;
+      border-radius: 12px;
+    }
+
+    .content-section h2 {
+      font-size: 23px;
+    }
+
+    .content-section h3 {
+      color: #14213d;
+      margin-bottom: 5px;
+    }
+
+    .tool-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tool-links a {
+      color: #0f766e;
+      text-decoration: none;
+      background: #eef8f6;
+      padding: 8px 12px;
+      border-radius: 7px;
+      font-size: 14px;
+    }
+
+    .tool-links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #14213d;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #a7f3d0;
+      text-decoration: none;
+      margin: 0 8px;
+      font-size: 14px;
+    }
+
+    footer p {
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 27px;
+      }
+
+      .tool-box {
+        padding: 18px;
+      }
+
+      nav a {
+        margin-left: 0;
+        margin-right: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html">ToolMaster</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="hero">
+    <h1>Free Image & PDF Converter</h1>
+    <p>
+      Convert images into PNG, JPG and WEBP formats.
+      You can also convert PDF pages into image files.
+      Free, simple and easy to use.
+    </p>
+  </section>
+
+  <section class="tool-box">
+    <h2>1. Image Format Converter</h2>
+    <p>
+      Upload an image and choose the format you want.
+      Supported input formats depend on your browser.
+    </p>
+
+    <div class="upload-area">
+      <strong>Select an image file</strong>
+      <input type="file" id="imageInput" accept="image/*">
+      <small>Maximum file size: 20 MB</small>
+    </div>
+
+    <img id="imagePreview" class="preview" alt="Selected image preview" hidden>
+
+    <label for="imageFormat">Convert image to:</label>
+    <select id="imageFormat">
+      <option value="image/png">PNG</option>
+      <option value="image/jpeg">JPG / JPEG</option>
+      <option value="image/webp">WEBP</option>
+    </select>
+
+    <br>
+    <button id="convertImageBtn" disabled>Convert Image</button>
+
+    <div id="imageStatus" class="status" aria-live="polite">
+      Select an image to get started.
+    </div>
+
+    <div id="imageDownload"></div>
+  </section>
+
+  <section class="tool-box">
+    <h2>2. PDF to Image Converter</h2>
+    <p>
+      Upload a PDF document and convert its pages into PNG or JPG images.
+    </p>
+
+    <div class="upload-area">
+      <strong>Select a PDF file</strong>
+      <input type="file" id="pdfInput" accept="application/pdf,.pdf">
+      <small>Maximum file size: 20 MB</small>
+    </div>
+
+    <label for="pdfFormat">Image output format:</label>
+    <select id="pdfFormat">
+      <option value="image/png">PNG</option>
+      <option value="image/jpeg">JPG / JPEG</option>
+    </select>
+
+    <label for="pdfQuality">Image quality:</label>
+    <select id="pdfQuality">
+      <option value="1.5">Normal</option>
+      <option value="2">High</option>
+      <option value="2.5">Very High</option>
+    </select>
+
+    <br>
+    <button id="convertPdfBtn" disabled>Convert PDF to Images</button>
+
+    <div id="pdfStatus" class="status" aria-live="polite">
+      Select a PDF file to get started.
+    </div>
+
+    <div id="pdfDownload"></div>
+  </section>
+
+  <section class="note">
+    <strong>Privacy:</strong> Your selected files are processed in your
+    browser. They are not uploaded to ToolMaster. PDF conversion uses
+    the PDF.js library loaded from a CDN.
+  </section>
+
+  <section class="content-section">
+    <h2>How to Convert Images</h2>
+    <ol>
+      <li>Select an image from your device.</li>
+      <li>Choose PNG, JPG or WEBP as the output format.</li>
+      <li>Click the Convert Image button.</li>
+      <li>Download your converted image.</li>
+    </ol>
+  </section>
+
+  <section class="content-section">
+    <h2>How to Convert PDF to Images</h2>
+    <ol>
+      <li>Select a PDF file from your device.</li>
+      <li>Choose PNG or JPG format.</li>
+      <li>Select the image quality.</li>
+      <li>Click Convert PDF to Images.</li>
+      <li>Download the converted pages individually.</li>
+    </ol>
+  </section>
+
+  <section class="content-section">
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Is this image converter free?</h3>
+    <p>Yes. ToolMaster provides this image and PDF converter free of charge.</p>
+
+    <h3>Can I convert JPG to PNG?</h3>
+    <p>Yes. Upload a JPG image and select PNG as the output format.</p>
+
+    <h3>Can I convert PNG to JPG?</h3>
+    <p>Yes. Select your PNG image and choose JPG as the output format.</p>
+
+    <h3>Can I convert PDF to PNG?</h3>
+    <p>Yes. You can convert PDF pages into PNG images.</p>
+
+    <h3>Does this tool upload my files?</h3>
+    <p>No. Your files are processed locally in your browser.</p>
+
+    <h3>Can I convert animated GIF files?</h3>
+    <p>
+      GIF files may be converted using their first displayed frame.
+      Animation is not preserved in the converted image.
+    </p>
+
+    <h3>Can I convert images to GIF?</h3>
+    <p>
+      This tool currently creates PNG, JPG and WEBP files.
+      It does not create animated GIF files.
+    </p>
+  </section>
+
+  <section class="content-section">
+    <h2>Explore More Free Tools</h2>
+    <div class="tool-links">
+      <a href="index.html">All Tools</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="age-calculator.html">Age Calculator</a>
+      <a href="percentage-calculator.html">Percentage Calculator</a>
+      <a href="password-generator.html">Password Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <p>© 2026 ToolMaster. All rights reserved.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<script>
+  const imageInput = document.getElementById("imageInput");
+  const imagePreview = document.getElementById("imagePreview");
+  const convertImageBtn = document.getElementById("convertImageBtn");
+  const imageStatus = document.getElementById("imageStatus");
+  const imageDownload = document.getElementById("imageDownload");
+
+  let selectedImage = null;
+  let imageObjectUrl = null;
+
+  const MAX_FILE_SIZE = 20 * 1024 * 1024;
+
+  imageInput.addEventListener("change", function () {
+    selectedImage = null;
+    convertImageBtn.disabled = true;
+    imageDownload.replaceChildren();
+
+    if (imageObjectUrl) {
+      URL.revokeObjectURL(imageObjectUrl);
+      imageObjectUrl = null;
+    }
+
+    const file = imageInput.files[0];
+
+    if (!file) {
+      imagePreview.hidden = true;
+      imageStatus.textContent = "Select an image to get started.";
+      return;
+    }
+
+    if (!file.type.startsWith("image/")) {
+      imageStatus.textContent = "Please select a valid image file.";
+      imageInput.value = "";
+      imagePreview.hidden = true;
+      return;
+    }
+
+    if (file.size > MAX_FILE_SIZE) {
+      imageStatus.textContent = "File is too large. Maximum size is 20 MB.";
+      imageInput.value = "";
+      imagePreview.hidden = true;
+      return;
+    }
+
+    selectedImage = file;
+    imageObjectUrl = URL.createObjectURL(file);
+
+    imagePreview.src = imageObjectUrl;
+    imagePreview.hidden = false;
+
+    imageStatus.textContent =
+      "Selected: " + file.name +
+      " (" + (file.size / 1024 / 1024).toFixed(2) + " MB)";
+
+    convertImageBtn.disabled = false;
+  });
+
+  convertImageBtn.addEventListener("click", function () {
+    if (!selectedImage) return;
+
+    convertImageBtn.disabled = true;
+    imageDownload.replaceChildren();
+    imageStatus.textContent = "Converting image...";
+
+    const outputType = document.getElementById("imageFormat").value;
+    const img = new Image();
+
+    img.onload = function () {
+      try {
+        const canvas = document.createElement("canvas");
+        canvas.width = img.naturalWidth;
+        canvas.height = img.naturalHeight;
+
+        const ctx = canvas.getContext("2d");
+
+        if (!ctx) {
+          throw new Error("Canvas is not supported by this browser.");
+        }
+
+        if (outputType === "image/jpeg") {
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+        }
+
+        ctx.drawImage(img, 0, 0);
+
+        canvas.toBlob(function (blob) {
+          convertImageBtn.disabled = false;
+
+          if (!blob) {
+            imageStatus.textContent =
+              "Conversion failed. Try another image or format.";
+            return;
+          }
+
+          const extension = outputType === "image/jpeg"
+            ? "jpg"
+            : outputType === "image/webp"
+              ? "webp"
+              : "png";
+
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement("a");
+
+          link.href = url;
+          link.download = "toolmaster-converted." + extension;
+          link.className = "download-link";
+          link.textContent = "Download " + extension.toUpperCase();
+
+          imageDownload.appendChild(link);
+
+          imageStatus.textContent =
+            "Conversion complete! Output size: " +
+            (blob.size / 1024 / 1024).toFixed(2) + " MB";
+        }, outputType, 0.92);
+
+      } catch (error) {
+        convertImageBtn.disabled = false;
+        imageStatus.textContent =
+          "Could not convert this image. Try another file.";
+      }
+    };
+
+    img.onerror = function () {
+      convertImageBtn.disabled = false;
+      imageStatus.textContent =
+        "This image format is not supported by your browser.";
+    };
+
+    img.src = imageObjectUrl;
+  });
+
+  // PDF converter
+
+  const pdfInput = document.getElementById("pdfInput");
+  const convertPdfBtn = document.getElementById("convertPdfBtn");
+  const pdfStatus = document.getElementById("pdfStatus");
+  const pdfDownload = document.getElementById("pdfDownload");
+
+  let selectedPdf = null;
+
+  if (window.pdfjsLib) {
+    pdfjsLib.GlobalWorkerOptions.workerSrc =
+      "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+  }
+
+  pdfInput.addEventListener("change", function () {
+    selectedPdf = null;
+    convertPdfBtn.disabled = true;
+    pdfDownload.replaceChildren();
+
+    const file = pdfInput.files[0];
+
+    if (!file) {
+      pdfStatus.textContent = "Select a PDF file to get started.";
+      return;
+    }
+
+    const isPdf = file.type === "application/pdf" ||
+      file.name.toLowerCase().endsWith(".pdf");
+
+    if (!isPdf) {
+      pdfStatus.textContent = "Please select a PDF file.";
+      pdfInput.value = "";
+      return;
+    }
+
+    if (file.size > MAX_FILE_SIZE) {
+      pdfStatus.textContent = "PDF is too large. Maximum size is 20 MB.";
+      pdfInput.value = "";
+      return;
+    }
+
+    selectedPdf = file;
+    convertPdfBtn.disabled = false;
+
+    pdfStatus.textContent =
+      "Selected: " + file.name +
+      " (" + (file.size / 1024 / 1024).toFixed(2) + " MB)";
+  });
+
+  convertPdfBtn.addEventListener("click", async function () {
+    if (!selectedPdf) return;
+
+    if (!window.pdfjsLib) {
+      pdfStatus.textContent =
+        "PDF library could not load. Please refresh the page and try again.";
+      return;
+    }
+
+    convertPdfBtn.disabled = true;
+    pdfDownload.replaceChildren();
+    pdfStatus.textContent = "Reading PDF...";
+
+    try {
+      const buffer = await selectedPdf.arrayBuffer();
+
+      const pdf = await pdfjsLib.getDocument({
+        data: new Uint8Array(buffer)
+      }).promise;
+
+      if (pdf.numPages > 30) {
+        throw new Error(
+          "This tool supports up to 30 PDF pages at a time. Please use a smaller PDF."
+        );
+      }
+
+      const outputType = document.getElementById("pdfFormat").value;
+      const scale = Number(document.getElementById("pdfQuality").value);
+
+      const extension = outputType === "image/jpeg" ? "jpg" : "png";
+
+      for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber++) {
+        pdfStatus.textContent =
+          "Converting page " + pageNumber + " of " + pdf.numPages + "...";
+
+        const page = await pdf.getPage(pageNumber);
+        const viewport = page.getViewport({ scale: scale });
+
+        const canvas = document.createElement("canvas");
+        const context = canvas.getContext("2d");
+
+        canvas.width = Math.ceil(viewport.width);
+        canvas.height = Math.ceil(viewport.height);
+
+        await page.render({
+          canvasContext: context,
+          viewport: viewport
+        }).promise;
+
+        const blob = await new Promise(function (resolve) {
+          canvas.toBlob(resolve, outputType, 0.92);
+        });
+
+        if (!blob) {
+          throw new Error("Could not create image for page " + pageNumber);
+        }
+
+        const url = URL.createObjectURL(blob);
+        const item = document.createElement("div");
+        item.className = "result-item";
+
+        const heading = document.createElement("strong");
+        heading.textContent = "PDF Page " + pageNumber;
+
+        const link = document.createElement("a");
+        link.href = url;
+        link.download =
+          "toolmaster-page-" + pageNumber + "." + extension;
+        link.className = "download-link";
+        link.textContent = "Download Page " + pageNumber;
+
+        item.appendChild(heading);
+        item.appendChild(document.createElement("br"));
+        item.appendChild(link);
+        pdfDownload.appendChild(item);
+
+        canvas.width = 0;
+        canvas.height = 0;
+        page.cleanup();
+      }
+
+      pdfStatus.textContent =
+        "Success! " + pdf.numPages +
+        " PDF page(s) converted. Download your images below.";
+
+    } catch (error) {
+      pdfStatus.textContent =
+        error.message || "PDF conversion failed. Please try another file.";
+    } finally {
+      convertPdfBtn.disabled = false;
+    }
+  });
+
+  window.addEventListener("beforeunload", function () {
+    if (imageObjectUrl) {
+      URL.revokeObjectURL(imageObjectUrl);
+    }
+  });
+</script>
+
+</body>
+</html>
