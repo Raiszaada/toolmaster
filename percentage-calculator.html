@@ -5,178 +5,389 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Free Percentage Calculator Online | ToolMaster</title>
+<title>Free Percentage Calculator Online – Calculate Percentages | ToolMaster</title>
 
-<meta name="description" content="Calculate percentages quickly and easily with our free online Percentage Calculator.">
+<meta name="description" content="Use ToolMaster's free online percentage calculator to find percentages, calculate what percentage one number is of another, and work out percentage increases and decreases.">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="ToolMaster">
+<meta name="theme-color" content="#14213d">
+
+<link rel="canonical" href="https://raiszaada.github.io/toolmaster/percentage-calculator.html">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Online Percentage Calculator | ToolMaster">
+<meta property="og:description" content="Calculate percentages, percentage increases and decreases quickly with ToolMaster's free online calculator.">
+<meta property="og:url" content="https://raiszaada.github.io/toolmaster/percentage-calculator.html">
+<meta property="og:site_name" content="ToolMaster">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Percentage Calculator | ToolMaster">
+<meta name="twitter:description" content="Calculate percentages, increases and decreases with this free online tool.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "ToolMaster Percentage Calculator",
+  "url": "https://raiszaada.github.io/toolmaster/percentage-calculator.html",
+  "description": "A free online calculator for finding percentages, percentage increases and decreases.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is this Percentage Calculator free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, ToolMaster's Percentage Calculator is free to use."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I calculate discounts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Use the first calculator to find a percentage of a price or amount."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I calculate percentage increase or decrease?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Enter the original value and the new value in the third calculator."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this calculator work on mobile phones?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The calculator works on mobile phones, tablets and computers."
+      }
+    }
+  ]
+}
+</script>
 
 <style>
-body {
-  font-family: Arial, sans-serif;
-  background: #f4f7fb;
-  margin: 0;
-  padding: 20px;
-  color: #222;
-  line-height: 1.6;
-}
-
-.container {
-  max-width: 750px;
-  margin: 30px auto;
-  background: white;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 2px 12px #ddd;
-}
-
-h1, h2 {
-  color: #174ea6;
-}
-
-.calculator {
-  background: #eef4ff;
-  padding: 20px;
-  border-radius: 10px;
-  margin: 20px 0;
-}
-
-input, button {
-  padding: 12px;
-  font-size: 16px;
-  margin: 8px 0;
-  border-radius: 6px;
+* {
   box-sizing: border-box;
 }
 
-input {
-  border: 1px solid #aaa;
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  margin: 0;
+  padding: 15px;
+  color: #263238;
+  line-height: 1.7;
+}
+
+header {
+  background: #14213d;
+  color: white;
+  text-align: center;
+  padding: 20px 12px;
+  border-radius: 12px;
+  max-width: 850px;
+  margin: 10px auto 20px;
+}
+
+header h2 {
+  color: white;
+  margin: 0;
+}
+
+header p {
+  margin: 5px 0 0;
+}
+
+.container {
+  max-width: 850px;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+h1, h2, h3 {
+  color: #14213d;
+  line-height: 1.35;
+}
+
+h1 {
+  font-size: 29px;
+}
+
+.calculator {
+  background: #eef5f5;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 22px 0;
+}
+
+.tool-box {
+  border-bottom: 1px solid #d5dfdf;
+  padding-bottom: 22px;
+  margin-bottom: 22px;
+}
+
+.tool-box:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+input, button {
+  padding: 13px;
+  font-size: 16px;
+  margin: 8px 0;
+  border-radius: 7px;
   width: 100%;
-  max-width: 300px;
+  max-width: 350px;
+}
+
+input {
+  border: 1px solid #b8c5c5;
+  background: white;
+}
+
+input:focus {
+  outline: 2px solid #0f766e;
+  border-color: #0f766e;
 }
 
 button {
-  background: #174ea6;
+  background: #0f766e;
   color: white;
   border: none;
   cursor: pointer;
+  font-weight: bold;
 }
 
 button:hover {
-  background: #103b80;
+  background: #115e59;
 }
 
 .result {
   font-weight: bold;
   font-size: 18px;
   margin-top: 12px;
-  color: #174ea6;
-}
-
-.tool-box {
-  border-bottom: 1px solid #ddd;
-  padding-bottom: 15px;
-  margin-bottom: 20px;
+  color: #0f766e;
+  overflow-wrap: anywhere;
 }
 
 a {
-  color: #174ea6;
+  color: #0f766e;
+}
+
+a:hover {
+  color: #14213d;
+}
+
+footer {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+  background: #14213d;
+  color: white;
+  border-radius: 12px;
+}
+
+footer a {
+  color: #8ee3d8;
+  text-decoration: none;
+  margin: 5px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .calculator {
+    padding: 14px;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<header>
+  <h2>ToolMaster</h2>
+  <p>Free Online Tools for Everyday Use</p>
+</header>
+
+<main class="container">
 
 <h1>Free Online Percentage Calculator</h1>
 
 <p>
-Calculate percentages quickly with our free Percentage
-Calculator. Find a percentage of a number, calculate
-what percentage one number is of another, and work out
-percentage increases or decreases.
+Calculate percentages quickly and easily with ToolMaster's free Percentage Calculator. Find a percentage of a number, discover what percentage one number is of another, and calculate percentage increases or decreases. No registration or payment is required.
 </p>
 
-<div class="calculator">
+<section class="calculator" aria-label="Percentage calculator">
 
 <div class="tool-box">
 <h2>1. Find Percentage of a Number</h2>
 <p>Example: What is 20% of 200?</p>
 
-<input type="number" id="percent1" placeholder="Enter percentage">
-<input type="number" id="number1" placeholder="Enter number">
+<label for="percent1">Percentage</label><br>
+<input type="number" id="percent1" placeholder="Enter percentage" step="any">
 
 <br>
-<button onclick="calculateFirst()">Calculate</button>
 
-<div class="result" id="result1"></div>
+<label for="number1">Number</label><br>
+<input type="number" id="number1" placeholder="Enter number" step="any">
+
+<br>
+<button type="button" onclick="calculateFirst()">Calculate Percentage</button>
+
+<div class="result" id="result1" aria-live="polite"></div>
 </div>
 
 <div class="tool-box">
 <h2>2. What Percentage Is One Number of Another?</h2>
 <p>Example: 50 is what percentage of 200?</p>
 
-<input type="number" id="number2" placeholder="Enter first number">
-<input type="number" id="number3" placeholder="Enter total number">
+<label for="number2">First Number</label><br>
+<input type="number" id="number2" placeholder="Enter first number" step="any">
 
 <br>
-<button onclick="calculateSecond()">Calculate</button>
 
-<div class="result" id="result2"></div>
+<label for="number3">Total Number</label><br>
+<input type="number" id="number3" placeholder="Enter total number" step="any">
+
+<br>
+<button type="button" onclick="calculateSecond()">Calculate Percentage</button>
+
+<div class="result" id="result2" aria-live="polite"></div>
 </div>
 
 <div class="tool-box">
 <h2>3. Percentage Increase or Decrease</h2>
 <p>Enter the original value and the new value.</p>
 
-<input type="number" id="oldValue" placeholder="Original value">
-<input type="number" id="newValue" placeholder="New value">
+<label for="oldValue">Original Value</label><br>
+<input type="number" id="oldValue" placeholder="Original value" step="any">
 
 <br>
-<button onclick="calculateChange()">Calculate</button>
 
-<div class="result" id="result3"></div>
+<label for="newValue">New Value</label><br>
+<input type="number" id="newValue" placeholder="New value" step="any">
+
+<br>
+<button type="button" onclick="calculateChange()">Calculate Change</button>
+
+<div class="result" id="result3" aria-live="polite"></div>
 </div>
 
-</div>
+</section>
 
+<section>
 <h2>How to Use the Percentage Calculator</h2>
 
 <ol>
 <li>Choose the calculation you want to perform.</li>
-<li>Enter the required numbers.</li>
+<li>Enter the required numbers in the input fields.</li>
 <li>Click the Calculate button.</li>
-<li>Your result will appear instantly.</li>
+<li>Your result will appear below the button.</li>
 </ol>
+</section>
 
+<section>
 <h2>What Is a Percentage?</h2>
 
 <p>
-A percentage is a way of expressing a number as a
-fraction of 100. The symbol used for percentage is %.
-Percentages are commonly used for discounts, marks,
-prices, business calculations and everyday mathematics.
+A percentage expresses a number as a fraction of 100. The symbol used for percentage is %. For example, 25% means 25 out of 100.
 </p>
 
+<p>
+Percentages are commonly used for shopping discounts, exam marks, price changes, business calculations, interest rates and everyday mathematics.
+</p>
+</section>
+
+<section>
+<h2>Percentage Calculation Formulas</h2>
+
+<h3>Percentage of a Number</h3>
+<p>Percentage × Number ÷ 100</p>
+
+<h3>What Percentage Is One Number of Another?</h3>
+<p>First Number ÷ Total Number × 100</p>
+
+<h3>Percentage Increase or Decrease</h3>
+<p>(New Value − Original Value) ÷ Absolute Original Value × 100</p>
+</section>
+
+<section>
 <h2>Frequently Asked Questions</h2>
 
 <h3>1. Is this Percentage Calculator free?</h3>
-<p>Yes, this calculator is free to use.</p>
+<p>Yes, ToolMaster's Percentage Calculator is completely free to use.</p>
 
 <h3>2. Can I calculate discounts?</h3>
-<p>Yes. You can use the first calculator to find the amount of a discount.</p>
+<p>Yes. Use the first calculator to find the discount amount. For example, you can calculate 20% of a product's price.</p>
 
 <h3>3. Can I calculate percentage increase?</h3>
-<p>Yes. Enter the original value and new value in the third calculator.</p>
+<p>Yes. Enter the original value and the new value in the third calculator to find the percentage increase or decrease.</p>
 
 <h3>4. Does it work on mobile phones?</h3>
-<p>Yes, the calculator works on phones, tablets and computers.</p>
+<p>Yes. The calculator is designed to work on mobile phones, tablets and desktop computers.</p>
 
-<p><a href="index.html">Back to ToolMaster Home</a></p>
+<h3>5. Do I need to create an account?</h3>
+<p>No. You can use the calculator directly without creating an account.</p>
+</section>
 
-</div>
+<section>
+<h2>Explore More Free Tools</h2>
+<ul>
+<li><a href="word-counter.html">Free Word Counter</a></li>
+<li><a href="age-calculator.html">Age Calculator</a></li>
+<li><a href="bmi-calculator.html">BMI Calculator</a></li>
+<li><a href="password-generator.html">Password Generator</a></li>
+<li><a href="image-compressor.html">Image Compressor</a></li>
+</ul>
+</section>
+
+<p><a href="index.html">← Back to ToolMaster Home</a></p>
+
+</main>
+
+<footer>
+<p>© 2026 ToolMaster. All Rights Reserved.</p>
+<a href="index.html">Home</a> |
+<a href="about.html">About Us</a> |
+<a href="contact.html">Contact Us</a> |
+<a href="privacy.html">Privacy Policy</a> |
+<a href="disclaimer.html">Disclaimer</a>
+</footer>
 
 <script>
-
 function getNumber(id) {
   return document.getElementById(id).value.trim();
 }
@@ -195,9 +406,17 @@ function calculateFirst() {
     return;
   }
 
+  const percentage = Number(p);
+  const number = Number(n);
+
+  if (!Number.isFinite(percentage) || !Number.isFinite(number)) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
   result.textContent =
-    p + "% of " + n + " = " +
-    showNumber(Number(p) * Number(n) / 100);
+    percentage + "% of " + number + " = " +
+    showNumber(percentage * number / 100);
 }
 
 function calculateSecond() {
@@ -210,13 +429,21 @@ function calculateSecond() {
     return;
   }
 
-  if (Number(b) === 0) {
+  const first = Number(a);
+  const total = Number(b);
+
+  if (!Number.isFinite(first) || !Number.isFinite(total)) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
+  if (total === 0) {
     result.textContent = "The total number cannot be zero.";
     return;
   }
 
   result.textContent =
-    showNumber(Number(a) / Number(b) * 100) + "%";
+    showNumber(first / total * 100) + "%";
 }
 
 function calculateChange() {
@@ -229,14 +456,21 @@ function calculateChange() {
     return;
   }
 
-  if (Number(oldVal) === 0) {
+  const oldNumber = Number(oldVal);
+  const newNumber = Number(newVal);
+
+  if (!Number.isFinite(oldNumber) || !Number.isFinite(newNumber)) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
+  if (oldNumber === 0) {
     result.textContent = "Original value cannot be zero.";
     return;
   }
 
   const change =
-    ((Number(newVal) - Number(oldVal)) /
-    Math.abs(Number(oldVal))) * 100;
+    ((newNumber - oldNumber) / Math.abs(oldNumber)) * 100;
 
   if (change > 0) {
     result.textContent =
@@ -248,7 +482,6 @@ function calculateChange() {
     result.textContent = "No percentage change: 0%.";
   }
 }
-
 </script>
 
 </body>
