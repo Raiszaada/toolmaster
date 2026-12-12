@@ -4,104 +4,331 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Age Calculator - Calculate Your Exact Age | ToolMaster</title>
-  <meta name="description" content="Calculate your exact age in years, months and days with our free online Age Calculator. Simple, fast and easy to use.">
+
+  <title>Free Age Calculator - Calculate Exact Age in Years, Months & Days | ToolMaster</title>
+
+  <meta name="description" content="Calculate your exact age in years, months and days with ToolMaster's free online Age Calculator. Fast, simple, accurate and easy to use on any device.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="ToolMaster">
+  <meta name="theme-color" content="#14213d">
+
+  <link rel="canonical" href="https://raiszaada.github.io/toolmaster/age-calculator.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Online Age Calculator | ToolMaster">
+  <meta property="og:description" content="Find your exact age in years, months and days with our free online calculator.">
+  <meta property="og:url" content="https://raiszaada.github.io/toolmaster/age-calculator.html">
+  <meta property="og:site_name" content="ToolMaster">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Age Calculator | ToolMaster">
+  <meta name="twitter:description" content="Calculate your exact age in years, months and days for free.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "ToolMaster Age Calculator",
+    "url": "https://raiszaada.github.io/toolmaster/age-calculator.html",
+    "description": "A free online age calculator that calculates age in years, months and days.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       font-family: Arial, sans-serif;
       background: #f4f7fb;
       margin: 0;
       padding: 20px;
-      color: #222;
-      line-height: 1.6;
+      color: #263238;
+      line-height: 1.7;
     }
-    .container {
-      max-width: 750px;
-      margin: 30px auto;
-      background: white;
-      padding: 25px;
+
+    header {
+      background: #14213d;
+      color: white;
+      text-align: center;
+      padding: 22px 15px;
       border-radius: 12px;
-      box-shadow: 0 2px 12px #ddd;
+      margin-bottom: 22px;
     }
-    h1, h2 { color: #174ea6; }
+
+    header h2 {
+      color: white;
+      margin: 0;
+      font-size: 26px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      color: #dce6f5;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      background: white;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+    }
+
+    h1, h2, h3 {
+      color: #14213d;
+      line-height: 1.3;
+    }
+
+    h1 {
+      font-size: 30px;
+    }
+
+    h2 {
+      margin-top: 28px;
+      font-size: 23px;
+    }
+
     .calculator {
-      background: #eef4ff;
-      padding: 20px;
-      border-radius: 10px;
-      margin: 20px 0;
+      background: #edf7f6;
+      padding: 22px;
+      border-radius: 12px;
+      margin: 25px 0;
+      border: 1px solid #d5e9e6;
     }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
     input, button {
-      padding: 12px;
+      width: 100%;
+      padding: 13px;
       font-size: 16px;
       margin: 8px 0;
-      border-radius: 6px;
+      border-radius: 7px;
     }
-    input { border: 1px solid #aaa; }
+
+    input {
+      border: 1px solid #bbb;
+      background: white;
+    }
+
     button {
-      background: #174ea6;
+      background: #0f766e;
       color: white;
       border: none;
       cursor: pointer;
+      font-weight: bold;
     }
-    button:hover { background: #103b80; }
+
+    button:hover {
+      background: #115e59;
+    }
+
     #result {
       font-weight: bold;
-      font-size: 18px;
-      margin-top: 15px;
-      color: #174ea6;
+      font-size: 19px;
+      margin-top: 18px;
+      color: #14213d;
+      padding: 12px;
+      border-radius: 8px;
+      background: white;
+      overflow-wrap: break-word;
     }
-    a { color: #174ea6; }
+
+    a {
+      color: #0f766e;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .tool-links {
+      background: #f4f7fb;
+      padding: 18px;
+      border-radius: 10px;
+      margin-top: 25px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 10px;
+      color: #555;
+      font-size: 14px;
+    }
+
+    footer a {
+      margin: 0 7px;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 10px;
+      }
+
+      .container {
+        padding: 18px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+      h2 {
+        font-size: 21px;
+      }
+    }
   </style>
 </head>
+
 <body>
-  <div class="container">
+
+  <header>
+    <h2>ToolMaster</h2>
+    <p>Free Online Tools for Everyday Use</p>
+  </header>
+
+  <main class="container">
+
     <h1>Free Online Age Calculator</h1>
 
     <p>
-      Use our free Age Calculator to find your exact age in
-      years, months and days. Simply enter your date of birth
-      and calculate your age instantly.
+      Want to know your exact age? Use our free Age Calculator
+      to calculate your age in years, months and days.
+      Simply enter your date of birth and get your result instantly.
+      This easy-to-use calculator works on mobile phones,
+      tablets and computers.
     </p>
 
-    <div class="calculator">
-      <h2>Calculate Your Age</h2>
-      <label for="dob">Enter Your Date of Birth:</label><br>
+    <section class="calculator" aria-labelledby="calculator-heading">
+
+      <h2 id="calculator-heading">Calculate Your Exact Age</h2>
+
+      <label for="dob">Enter Your Date of Birth:</label>
+
       <input type="date" id="dob">
-      <br>
-      <button onclick="calculateAge()">Calculate Age</button>
-      <div id="result" aria-live="polite"></div>
-    </div>
 
-    <h2>How to Use the Age Calculator</h2>
-    <ol>
-      <li>Select your date of birth.</li>
-      <li>Click the Calculate Age button.</li>
-      <li>Your exact age will appear on the screen.</li>
-    </ol>
+      <button type="button" onclick="calculateAge()">
+        Calculate My Age
+      </button>
 
-    <h2>Why Use an Age Calculator?</h2>
+      <div id="result" aria-live="polite" role="status">
+        Your age result will appear here.
+      </div>
+
+    </section>
+
+    <section>
+      <h2>What Is an Age Calculator?</h2>
+
+      <p>
+        An age calculator is a free online tool that helps you
+        find the time between your date of birth and today's date.
+        It displays your age in years, months and days without
+        requiring manual calculations.
+      </p>
+    </section>
+
+    <section>
+      <h2>How to Use the Age Calculator</h2>
+
+      <ol>
+        <li>Open the Age Calculator on this page.</li>
+        <li>Select your date of birth from the calendar.</li>
+        <li>Click the Calculate My Age button.</li>
+        <li>Your age will appear in years, months and days.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Why Use Our Free Age Calculator?</h2>
+
+      <ul>
+        <li>Completely free to use.</li>
+        <li>Quick age calculation.</li>
+        <li>Shows years, months and days.</li>
+        <li>Works on mobile, tablet and desktop.</li>
+        <li>No registration or installation required.</li>
+        <li>Your date of birth is processed in your browser.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>1. Is this Age Calculator free?</h3>
+      <p>
+        Yes. ToolMaster's Age Calculator is completely free
+        and does not require registration.
+      </p>
+
+      <h3>2. Can I calculate my age in years, months and days?</h3>
+      <p>
+        Yes. The calculator displays your age in years,
+        months and days.
+      </p>
+
+      <h3>3. Does this calculator work on mobile phones?</h3>
+      <p>
+        Yes. You can use this online age calculator on
+        smartphones, tablets and computers.
+      </p>
+
+      <h3>4. Is my date of birth stored?</h3>
+      <p>
+        No. The calculation takes place directly in your browser.
+        Your date of birth is not sent to our server by this tool.
+      </p>
+
+      <h3>5. Can I calculate my age for a past date?</h3>
+      <p>
+        This calculator currently calculates your age up to
+        today's date.
+      </p>
+    </section>
+
+    <section class="tool-links">
+      <h2>Explore More Free Tools</h2>
+
+      <ul>
+        <li><a href="index.html">All Free Tools</a></li>
+        <li><a href="word-counter.html">Word Counter</a></li>
+        <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
+        <li><a href="password-generator.html">Password Generator</a></li>
+        <li><a href="image-compressor.html">Image Compressor</a></li>
+        <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+      </ul>
+    </section>
+
     <p>
-      An age calculator helps you find your current age quickly.
-      You can use it for personal records, filling out forms,
-      checking birthdays and other everyday needs.
+      <a href="index.html">← Back to ToolMaster Home</a>
     </p>
 
-    <h2>Frequently Asked Questions</h2>
+  </main>
 
-    <h3>1. Is this Age Calculator free?</h3>
-    <p>Yes, this online Age Calculator is completely free to use.</p>
-
-    <h3>2. Does it calculate age in months and days?</h3>
-    <p>Yes, it shows your age in years, months and days.</p>
-
-    <h3>3. Can I use it on my mobile phone?</h3>
-    <p>Yes, this calculator works on mobile phones, tablets and computers.</p>
-
-    <h3>4. Is my date of birth saved?</h3>
-    <p>No. This calculator works directly in your browser and does not send your date of birth to a server.</p>
-
-    <p><a href="index.html">Back to ToolMaster Home</a></p>
-  </div>
+  <footer>
+    <p>© 2026 ToolMaster. All Rights Reserved.</p>
+    <a href="about.html">About Us</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="disclaimer.html">Disclaimer</a>
+  </footer>
 
   <script>
     function calculateAge() {
@@ -113,25 +340,40 @@
         return;
       }
 
-      const dob = new Date(dobValue + "T00:00:00");
+      const parts = dobValue.split("-").map(Number);
+      const birth = new Date(parts[0], parts[1] - 1, parts[2]);
       const today = new Date();
+
       today.setHours(0, 0, 0, 0);
 
-      if (dob > today) {
+      if (
+        birth.getFullYear() !== parts[0] ||
+        birth.getMonth() !== parts[1] - 1 ||
+        birth.getDate() !== parts[2]
+      ) {
+        result.textContent = "Please enter a valid date of birth.";
+        return;
+      }
+
+      if (birth > today) {
         result.textContent = "Date of birth cannot be in the future.";
         return;
       }
 
-      let years = today.getFullYear() - dob.getFullYear();
-      let months = today.getMonth() - dob.getMonth();
-      let days = today.getDate() - dob.getDate();
+      let years = today.getFullYear() - birth.getFullYear();
+      let months = today.getMonth() - birth.getMonth();
+      let days = today.getDate() - birth.getDate();
 
       if (days < 0) {
         months--;
-        const previousMonth = new Date(
-          today.getFullYear(), today.getMonth(), 0
-        );
-        days += previousMonth.getDate();
+
+        const daysInPreviousMonth = new Date(
+          today.getFullYear(),
+          today.getMonth(),
+          0
+        ).getDate();
+
+        days += daysInPreviousMonth;
       }
 
       if (months < 0) {
@@ -143,6 +385,11 @@
         "Your Age: " + years + " Years, " +
         months + " Months, " + days + " Days";
     }
+
+    // Prevent selecting a future date of birth.
+    document.getElementById("dob").max =
+      new Date().toISOString().split("T")[0];
   </script>
+
 </body>
 </html>
