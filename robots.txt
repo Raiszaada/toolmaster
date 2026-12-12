@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://raiszaada.github.io/toolmaster/sitemap.xml
