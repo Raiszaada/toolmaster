@@ -4,64 +4,348 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Online Word Counter - ToolMaster</title>
-  <meta name="description" content="Count words, characters and sentences easily with ToolMaster's free online word counter.">
+
+  <title>Free Online Word Counter - Count Words & Characters | ToolMaster</title>
+  <meta name="description" content="Use ToolMaster's free online Word Counter to count words, characters and sentences. Fast, simple and mobile-friendly.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="ToolMaster">
+  <meta name="theme-color" content="#14213d">
+  <link rel="canonical" href="https://raiszaada.github.io/toolmaster/word-counter.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Online Word Counter | ToolMaster">
+  <meta property="og:description" content="Count words, characters and sentences with our free online Word Counter.">
+  <meta property="og:url" content="https://raiszaada.github.io/toolmaster/word-counter.html">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free Online Word Counter | ToolMaster">
+  <meta name="twitter:description" content="Count words, characters and sentences for free.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free Online Word Counter",
+    "url": "https://raiszaada.github.io/toolmaster/word-counter.html",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
   <style>
-    body { font-family: Arial, sans-serif; max-width: 850px; margin: 30px auto; padding: 20px; line-height: 1.7; color: #333; }
-    h1, h2 { color: #2457c5; }
-    textarea { width: 100%; min-height: 150px; padding: 12px; box-sizing: border-box; }
-    button { padding: 10px 18px; margin-top: 10px; cursor: pointer; }
-    .result { background: #f1f5ff; padding: 15px; margin-top: 15px; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      color: #333;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #14213d;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+    }
+
+    header h1 {
+      font-size: 32px;
+    }
+
+    nav {
+      background: #0f766e;
+      padding: 12px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 6px 10px;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 25px auto;
+      padding: 0 15px;
+    }
+
+    .box {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 22px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.06);
+    }
+
+    h2, h3 {
+      color: #14213d;
+      margin-bottom: 12px;
+    }
+
+    p {
+      margin-bottom: 12px;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 180px;
+      padding: 14px;
+      border: 1px solid #bbb;
+      border-radius: 7px;
+      font-size: 16px;
+      resize: vertical;
+      font-family: Arial, sans-serif;
+    }
+
+    button {
+      background: #0f766e;
+      color: white;
+      border: none;
+      padding: 12px 22px;
+      margin-top: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #115e59;
+    }
+
+    .result {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .stat {
+      background: #edf5f5;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 25px;
+      color: #0f766e;
+    }
+
+    ol {
+      padding-left: 22px;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .links a {
+      background: #e8f6f6;
+      color: #0f766e;
+      padding: 8px 12px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .links a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #14213d;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      margin-top: 30px;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      margin: 5px 8px;
+      display: inline-block;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 26px;
+      }
+
+      .box {
+        padding: 18px;
+      }
+    }
   </style>
 </head>
+
 <body>
 
-<h1>Free Online Word Counter</h1>
+<header>
+  <h1>Free Online Word Counter</h1>
+  <p>Count Words, Characters and Sentences Easily</p>
+</header>
 
-<p>ToolMaster's free Word Counter helps you count words, characters and sentences in your text. It is useful for students, writers, bloggers and anyone who works with text.</p>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
 
-<h2>Try Our Word Counter</h2>
-<textarea id="text" placeholder="Type or paste your text here..."></textarea>
-<button onclick="countText()">Count Words</button>
+<main>
 
-<div class="result" id="result">
-  Words: 0 | Characters: 0 | Sentences: 0
-</div>
+  <section class="box">
+    <h2>About Our Word Counter</h2>
+    <p>
+      ToolMaster's free Word Counter helps students, writers, bloggers
+      and professionals count words, characters and sentences in their text.
+      It works directly in your browser.
+    </p>
+  </section>
 
-<h2>How to Use the Word Counter</h2>
-<ol>
-  <li>Type or paste your text in the box.</li>
-  <li>Click the Count Words button.</li>
-  <li>See your word, character and sentence counts.</li>
-</ol>
+  <section class="box">
+    <h2>Try Our Free Word Counter</h2>
 
-<h2>Why Use a Word Counter?</h2>
-<p>A word counter helps you stay within writing limits for school assignments, articles, essays, blog posts and social media content.</p>
+    <textarea id="text" placeholder="Type or paste your text here..." oninput="countText()"></textarea>
 
-<h2>Frequently Asked Questions</h2>
+    <div class="result" aria-live="polite">
+      <div class="stat">
+        <strong id="words">0</strong>
+        Words
+      </div>
+      <div class="stat">
+        <strong id="characters">0</strong>
+        Characters
+      </div>
+      <div class="stat">
+        <strong id="noSpaces">0</strong>
+        Characters without spaces
+      </div>
+      <div class="stat">
+        <strong id="sentences">0</strong>
+        Sentences
+      </div>
+    </div>
 
-<h3>Is this Word Counter free?</h3>
-<p>Yes, you can use this online word counter for free.</p>
+    <button type="button" onclick="clearText()">Clear Text</button>
+  </section>
 
-<h3>Can I count characters too?</h3>
-<p>Yes, the tool shows both characters with spaces and word counts.</p>
+  <section class="box">
+    <h2>How to Use the Word Counter</h2>
+    <ol>
+      <li>Type or paste your text into the text box.</li>
+      <li>The word and character counts update automatically.</li>
+      <li>Check your sentence count and other results.</li>
+      <li>Use Clear Text to start again.</li>
+    </ol>
+  </section>
 
-<h3>Does it work on mobile?</h3>
-<p>Yes, the page is designed to work on mobile phones and computers.</p>
+  <section class="box">
+    <h2>Why Use a Word Counter?</h2>
+    <p>
+      A word counter helps you stay within writing limits for school
+      assignments, essays, articles, blog posts and social media content.
+      It also helps you check character limits before submitting text.
+    </p>
+    <p>
+      Your text is processed locally in your browser and is not uploaded
+      to our website.
+    </p>
+  </section>
 
-<p><a href="index.html">Back to ToolMaster Home</a></p>
+  <section class="box">
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Is this Word Counter free?</h3>
+    <p>Yes, you can use this online Word Counter for free.</p>
+
+    <h3>Can I count characters too?</h3>
+    <p>Yes, it counts characters both with and without spaces.</p>
+
+    <h3>Does it work on mobile?</h3>
+    <p>Yes, the page works on mobile phones, tablets and computers.</p>
+
+    <h3>Is my text uploaded?</h3>
+    <p>No. Your text is processed locally in your browser.</p>
+  </section>
+
+  <section class="box">
+    <h2>Explore More ToolMaster Pages</h2>
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="age-calculator.html">Age Calculator</a>
+      <a href="percentage-calculator.html">Percentage Calculator</a>
+      <a href="password-generator.html">Password Generator</a>
+      <a href="image-compressor.html">Image Compressor</a>
+      <a href="bmi-calculator.html">BMI Calculator</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <h3>ToolMaster</h3>
+  <p>Free and simple online tools for everyone.</p>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <p>© 2026 ToolMaster. All rights reserved.</p>
+</footer>
 
 <script>
 function countText() {
   const text = document.getElementById("text").value;
-  const words = text.trim() ? text.trim().split(/\s+/).length : 0;
-  const characters = text.length;
-  const sentences = text.trim() ? (text.match(/[.!?]+/g) || []).length : 0;
 
-  document.getElementById("result").innerHTML =
-    "Words: " + words +
-    " | Characters: " + characters +
-    " | Sentences: " + sentences;
+  const words = text.trim()
+    ? text.trim().split(/\s+/).length
+    : 0;
+
+  const characters = text.length;
+  const noSpaces = text.replace(/\s/g, "").length;
+
+  const sentences = text.trim()
+    ? (text.match(/[.!?]+/g) || []).length
+    : 0;
+
+  document.getElementById("words").textContent = words;
+  document.getElementById("characters").textContent = characters;
+  document.getElementById("noSpaces").textContent = noSpaces;
+  document.getElementById("sentences").textContent = sentences;
+}
+
+function clearText() {
+  document.getElementById("text").value = "";
+  countText();
 }
 </script>
 
