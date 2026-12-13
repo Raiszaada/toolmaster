@@ -8,7 +8,6 @@
   <title>Free Age Calculator - Calculate Exact Age in Years, Months & Days | ToolMaster</title>
 
   <meta name="description" content="Calculate your exact age in years, months and days with ToolMaster's free online Age Calculator. Fast, simple, accurate and easy to use on any device.">
-
   <meta name="robots" content="index, follow">
   <meta name="author" content="ToolMaster">
   <meta name="theme-color" content="#14213d">
@@ -166,6 +165,14 @@
       margin-top: 25px;
     }
 
+    .tool-links ul {
+      padding-left: 22px;
+    }
+
+    .tool-links li {
+      margin-bottom: 8px;
+    }
+
     footer {
       text-align: center;
       padding: 20px 10px;
@@ -175,6 +182,7 @@
 
     footer a {
       margin: 0 7px;
+      display: inline-block;
     }
 
     @media (max-width: 600px) {
@@ -304,15 +312,19 @@
     </section>
 
     <section class="tool-links">
-      <h2>Explore More Free Tools</h2>
+      <h2>Explore More ToolMaster Pages</h2>
 
       <ul>
-        <li><a href="index.html">All Free Tools</a></li>
+        <li><a href="index.html">ToolMaster Home - All Free Tools</a></li>
         <li><a href="word-counter.html">Word Counter</a></li>
         <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
         <li><a href="password-generator.html">Password Generator</a></li>
         <li><a href="image-compressor.html">Image Compressor</a></li>
         <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+        <li><a href="about.html">About ToolMaster</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="disclaimer.html">Disclaimer</a></li>
       </ul>
     </section>
 
@@ -331,6 +343,15 @@
   </footer>
 
   <script>
+    function getLocalDateString() {
+      const today = new Date();
+      const year = today.getFullYear();
+      const month = String(today.getMonth() + 1).padStart(2, "0");
+      const day = String(today.getDate()).padStart(2, "0");
+
+      return `${year}-${month}-${day}`;
+    }
+
     function calculateAge() {
       const dobValue = document.getElementById("dob").value;
       const result = document.getElementById("result");
@@ -386,9 +407,8 @@
         months + " Months, " + days + " Days";
     }
 
-    // Prevent selecting a future date of birth.
-    document.getElementById("dob").max =
-      new Date().toISOString().split("T")[0];
+    // Set the maximum date using the device's local date.
+    document.getElementById("dob").max = getLocalDateString();
   </script>
 
 </body>
