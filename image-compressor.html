@@ -6,9 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Free Image Compressor Online – Reduce Image Size | ToolMaster</title>
-
 <meta name="description" content="Compress images online for free with ToolMaster. Reduce JPG, PNG and other supported image file sizes with adjustable quality. Preview and download compressed images instantly.">
-
 <meta name="robots" content="index, follow">
 <meta name="author" content="ToolMaster">
 <meta name="theme-color" content="#14213d">
@@ -195,6 +193,21 @@ footer a {
   margin: 5px;
 }
 
+.page-links {
+  background: #f3f6fb;
+  padding: 18px;
+  border-radius: 10px;
+  margin-top: 25px;
+}
+
+.page-links ul {
+  padding-left: 22px;
+}
+
+.page-links li {
+  margin: 7px 0;
+}
+
 @media (max-width: 600px) {
   .container {
     padding: 18px;
@@ -304,14 +317,20 @@ This tool accepts common image formats such as JPG, PNG, WEBP, GIF, BMP and AVIF
 <p>The maximum supported input file size is 20 MB.</p>
 </section>
 
-<section>
-<h2>Explore More Free Tools</h2>
+<section class="page-links">
+<h2>Explore All ToolMaster Pages</h2>
+<p>Discover more free online tools and learn about ToolMaster.</p>
 <ul>
+<li><a href="index.html">ToolMaster Home</a></li>
 <li><a href="word-counter.html">Word Counter</a></li>
 <li><a href="age-calculator.html">Age Calculator</a></li>
 <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
 <li><a href="password-generator.html">Password Generator</a></li>
 <li><a href="bmi-calculator.html">BMI Calculator</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="disclaimer.html">Disclaimer</a></li>
 </ul>
 </section>
 
@@ -414,8 +433,6 @@ function compressImage() {
         return;
       }
 
-      // White background prevents transparent areas
-      // from turning black in JPEG output.
       ctx.fillStyle = "#ffffff";
       ctx.fillRect(0, 0, width, height);
       ctx.drawImage(img, 0, 0, width, height);
@@ -439,7 +456,6 @@ function compressImage() {
 
         const originalSize = file.size / 1024;
         const newSize = blob.size / 1024;
-
         const difference = ((file.size - blob.size) / file.size) * 100;
 
         let changeText;
