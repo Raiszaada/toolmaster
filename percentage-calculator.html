@@ -5,9 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Free Percentage Calculator Online – Calculate Percentages | ToolMaster</title>
+<title>Percentage Calculator - Find Percentages, Increase & Decrease | ToolMaster</title>
 
-<meta name="description" content="Use ToolMaster's free online percentage calculator to find percentages, calculate what percentage one number is of another, and work out percentage increases and decreases.">
+<meta name="description" content="Calculate percentages online for free with ToolMaster. Find a percentage of a number, work out percentage increases and decreases, and calculate discounts easily.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="ToolMaster">
 <meta name="theme-color" content="#14213d">
@@ -16,13 +16,13 @@
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Free Online Percentage Calculator | ToolMaster">
-<meta property="og:description" content="Calculate percentages, percentage increases and decreases quickly with ToolMaster's free online calculator.">
+<meta property="og:description" content="Find percentages, calculate discounts, and work out percentage increases or decreases with this free online calculator.">
 <meta property="og:url" content="https://raiszaada.github.io/toolmaster/percentage-calculator.html">
 <meta property="og:site_name" content="ToolMaster">
 
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Free Percentage Calculator | ToolMaster">
-<meta name="twitter:description" content="Calculate percentages, increases and decreases with this free online tool.">
+<meta name="twitter:description" content="Calculate percentages, discounts, increases and decreases with ToolMaster's free online calculator.">
 
 <script type="application/ld+json">
 {
@@ -30,7 +30,7 @@
   "@type": "WebApplication",
   "name": "ToolMaster Percentage Calculator",
   "url": "https://raiszaada.github.io/toolmaster/percentage-calculator.html",
-  "description": "A free online calculator for finding percentages, percentage increases and decreases.",
+  "description": "A free online percentage calculator for finding percentages, percentage increases, percentage decreases and discounts.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
   "offers": {
@@ -38,47 +38,6 @@
     "price": "0",
     "priceCurrency": "USD"
   }
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Is this Percentage Calculator free?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes, ToolMaster's Percentage Calculator is free to use."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I calculate discounts?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Use the first calculator to find a percentage of a price or amount."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I calculate percentage increase or decrease?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Enter the original value and the new value in the third calculator."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does this calculator work on mobile phones?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. The calculator works on mobile phones, tablets and computers."
-      }
-    }
-  ]
 }
 </script>
 
@@ -133,6 +92,14 @@ h1 {
   font-size: 29px;
 }
 
+h2 {
+  font-size: 23px;
+}
+
+h3 {
+  font-size: 19px;
+}
+
 .calculator {
   background: #eef5f5;
   padding: 20px;
@@ -149,6 +116,12 @@ h1 {
 .tool-box:last-child {
   border-bottom: none;
   margin-bottom: 0;
+}
+
+label {
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 8px;
 }
 
 input, button {
@@ -209,6 +182,14 @@ a:hover {
   margin-bottom: 8px;
 }
 
+.formula {
+  background: #f3f6fb;
+  border-left: 4px solid #0f766e;
+  padding: 12px 15px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
 footer {
   max-width: 850px;
   margin: 20px auto;
@@ -239,6 +220,10 @@ footer a:hover {
     font-size: 24px;
   }
 
+  h2 {
+    font-size: 21px;
+  }
+
   .calculator {
     padding: 14px;
   }
@@ -258,16 +243,25 @@ footer a:hover {
 <h1>Free Online Percentage Calculator</h1>
 
 <p>
-Calculate percentages quickly and easily with ToolMaster's free Percentage Calculator. Find a percentage of a number, discover what percentage one number is of another, and calculate percentage increases or decreases. No registration or payment is required.
+Use ToolMaster's free online Percentage Calculator to solve common
+percentage problems quickly and easily. Find a percentage of a
+number, calculate what percentage one number is of another, and
+work out percentage increases or decreases. You can also use it
+to calculate discount amounts and compare changes in prices.
+No registration, payment or software installation is required.
 </p>
 
 <section class="calculator" aria-label="Percentage calculator">
 
 <div class="tool-box">
-<h2>1. Find Percentage of a Number</h2>
-<p>Example: What is 20% of 200?</p>
+<h2>1. Find a Percentage of a Number</h2>
 
-<label for="percent1">Percentage</label><br>
+<p>
+Find a percentage of any number. For example, calculate
+20% of 200 to get 40.
+</p>
+
+<label for="percent1">Percentage (%)</label><br>
 <input type="number" id="percent1" placeholder="Enter percentage" step="any">
 
 <br>
@@ -278,12 +272,16 @@ Calculate percentages quickly and easily with ToolMaster's free Percentage Calcu
 <br>
 <button type="button" onclick="calculateFirst()">Calculate Percentage</button>
 
-<div class="result" id="result1" aria-live="polite"></div>
+<div class="result" id="result1" aria-live="polite" role="status"></div>
 </div>
 
 <div class="tool-box">
 <h2>2. What Percentage Is One Number of Another?</h2>
-<p>Example: 50 is what percentage of 200?</p>
+
+<p>
+Find out what percentage one number represents of another.
+For example, 50 is 25% of 200.
+</p>
 
 <label for="number2">First Number</label><br>
 <input type="number" id="number2" placeholder="Enter first number" step="any">
@@ -296,12 +294,16 @@ Calculate percentages quickly and easily with ToolMaster's free Percentage Calcu
 <br>
 <button type="button" onclick="calculateSecond()">Calculate Percentage</button>
 
-<div class="result" id="result2" aria-live="polite"></div>
+<div class="result" id="result2" aria-live="polite" role="status"></div>
 </div>
 
 <div class="tool-box">
 <h2>3. Percentage Increase or Decrease</h2>
-<p>Enter the original value and the new value.</p>
+
+<p>
+Compare an original value with a new value to find the
+percentage increase or decrease.
+</p>
 
 <label for="oldValue">Original Value</label><br>
 <input type="number" id="oldValue" placeholder="Original value" step="any">
@@ -314,7 +316,7 @@ Calculate percentages quickly and easily with ToolMaster's free Percentage Calcu
 <br>
 <button type="button" onclick="calculateChange()">Calculate Change</button>
 
-<div class="result" id="result3" aria-live="polite"></div>
+<div class="result" id="result3" aria-live="polite" role="status"></div>
 </div>
 
 </section>
@@ -322,60 +324,202 @@ Calculate percentages quickly and easily with ToolMaster's free Percentage Calcu
 <section>
 <h2>How to Use the Percentage Calculator</h2>
 
+<p>
+This calculator provides three different types of percentage
+calculations. Follow the instructions for the calculation
+you need:
+</p>
+
 <ol>
-<li>Choose the calculation you want to perform.</li>
+<li>Choose one of the three calculator sections.</li>
 <li>Enter the required numbers in the input fields.</li>
-<li>Click the Calculate button.</li>
-<li>Your result will appear below the button.</li>
+<li>Click the relevant Calculate button.</li>
+<li>Your answer will appear below the button.</li>
 </ol>
+
+<p>
+You can enter whole numbers or decimal values. Make sure
+all required fields are filled in before calculating.
+</p>
 </section>
 
 <section>
 <h2>What Is a Percentage?</h2>
 
 <p>
-A percentage expresses a number as a fraction of 100. The symbol used for percentage is %. For example, 25% means 25 out of 100.
+A percentage is a way of expressing a number as a fraction
+of 100. The percentage symbol is %. For example, 25% means
+25 out of every 100, while 50% represents one half.
 </p>
 
 <p>
-Percentages are commonly used for shopping discounts, exam marks, price changes, business calculations, interest rates and everyday mathematics.
+Percentages are commonly used in shopping discounts, exam
+marks, price changes, business calculations, statistics,
+interest rates and everyday mathematics.
 </p>
 </section>
 
 <section>
 <h2>Percentage Calculation Formulas</h2>
 
-<h3>Percentage of a Number</h3>
-<p>Percentage × Number ÷ 100</p>
+<h3>1. Percentage of a Number</h3>
 
-<h3>What Percentage Is One Number of Another?</h3>
-<p>First Number ÷ Total Number × 100</p>
+<p>
+To find a percentage of a number, multiply the percentage
+by the number and divide the result by 100.
+</p>
 
-<h3>Percentage Increase or Decrease</h3>
-<p>(New Value − Original Value) ÷ Absolute Original Value × 100</p>
+<div class="formula">
+<strong>Formula:</strong>
+Percentage × Number ÷ 100
+</div>
+
+<p>
+Example: 20% of 200 = 20 × 200 ÷ 100 = 40.
+</p>
+
+<h3>2. What Percentage Is One Number of Another?</h3>
+
+<p>
+Divide the first number by the total number and multiply
+the answer by 100.
+</p>
+
+<div class="formula">
+<strong>Formula:</strong>
+First Number ÷ Total Number × 100
+</div>
+
+<p>
+Example: 50 ÷ 200 × 100 = 25%.
+</p>
+
+<h3>3. Percentage Increase or Decrease</h3>
+
+<p>
+Subtract the original value from the new value, divide
+the difference by the absolute original value, and
+multiply by 100.
+</p>
+
+<div class="formula">
+<strong>Formula:</strong>
+(New Value − Original Value) ÷ |Original Value| × 100
+</div>
+
+<p>
+A positive result indicates an increase. A negative result
+indicates a decrease. The calculator displays the direction
+of the change in its answer.
+</p>
+</section>
+
+<section>
+<h2>How to Calculate a Discount Percentage</h2>
+
+<p>
+You can use the first calculator to find the amount of a
+discount. For example, if a product costs 1,000 and has
+a 20% discount, calculate 20% of 1,000. The discount
+amount is 200.
+</p>
+
+<p>
+Subtract the discount amount from the original price:
+1,000 − 200 = 800. The final price after the discount
+is 800.
+</p>
+</section>
+
+<section>
+<h2>Practical Uses of Percentage Calculations</h2>
+
+<ul>
+<li><strong>Shopping:</strong> Calculate sale discounts and reduced prices.</li>
+<li><strong>Education:</strong> Work out exam marks and test scores as percentages.</li>
+<li><strong>Business:</strong> Compare changes in sales, costs and revenue.</li>
+<li><strong>Finance:</strong> Understand percentage changes in amounts and rates.</li>
+<li><strong>Daily life:</strong> Compare quantities and calculate proportions.</li>
+</ul>
 </section>
 
 <section>
 <h2>Frequently Asked Questions</h2>
 
 <h3>1. Is this Percentage Calculator free?</h3>
-<p>Yes, ToolMaster's Percentage Calculator is completely free to use.</p>
+<p>
+Yes. ToolMaster's Percentage Calculator is free to use.
+You do not need to register or pay to calculate percentages.
+</p>
 
-<h3>2. Can I calculate discounts?</h3>
-<p>Yes. Use the first calculator to find the discount amount. For example, you can calculate 20% of a product's price.</p>
+<h3>2. How do I calculate 20% of a number?</h3>
+<p>
+Enter 20 in the percentage field and your number in the
+number field of the first calculator. Click Calculate
+Percentage to see the result.
+</p>
 
-<h3>3. Can I calculate percentage increase?</h3>
-<p>Yes. Enter the original value and the new value in the third calculator to find the percentage increase or decrease.</p>
+<h3>3. How can I calculate a discount?</h3>
+<p>
+Use the first calculator to find the discount amount.
+For example, 20% of 1,000 is 200. Subtract 200 from
+1,000 to get the discounted price of 800.
+</p>
 
-<h3>4. Does it work on mobile phones?</h3>
-<p>Yes. The calculator is designed to work on mobile phones, tablets and desktop computers.</p>
+<h3>4. How do I find what percentage one number is of another?</h3>
+<p>
+Use the second calculator. Enter the first number and
+the total number. The calculator divides the first number
+by the total and multiplies the result by 100.
+</p>
 
-<h3>5. Do I need to create an account?</h3>
-<p>No. You can use the calculator directly without creating an account.</p>
+<h3>5. How can I calculate percentage increase?</h3>
+<p>
+Enter the original value and the new value in the third
+calculator. If the new value is higher, the calculator
+displays the percentage increase.
+</p>
+
+<h3>6. Can I calculate percentage decrease?</h3>
+<p>
+Yes. Enter a new value that is lower than the original
+value. The calculator will display the percentage decrease.
+</p>
+
+<h3>7. Does the calculator accept decimal numbers?</h3>
+<p>
+Yes. You can enter decimal values as well as whole numbers.
+</p>
+
+<h3>8. Why can't the total or original value be zero?</h3>
+<p>
+The second calculation divides by the total number, and
+the third calculation divides by the original value.
+Division by zero is not defined, so these calculations
+require a non-zero value.
+</p>
+
+<h3>9. Does this calculator work on mobile phones?</h3>
+<p>
+Yes. The calculator is designed to work on mobile phones,
+tablets, laptops and desktop computers.
+</p>
+
+<h3>10. Do I need to create an account?</h3>
+<p>
+No. You can use all three percentage calculators directly
+on this webpage without creating an account.
+</p>
 </section>
 
 <section class="tool-links">
-<h2>Explore More ToolMaster Pages</h2>
+<h2>Explore More Free ToolMaster Tools</h2>
+
+<p>
+Explore our other free online tools for calculations
+and everyday tasks:
+</p>
+
 <ul>
 <li><a href="index.html">ToolMaster Home - All Free Tools</a></li>
 <li><a href="word-counter.html">Word Counter</a></li>
@@ -430,9 +574,15 @@ function calculateFirst() {
     return;
   }
 
+  const answer = percentage * number / 100;
+
+  if (!Number.isFinite(answer)) {
+    result.textContent = "The result is too large to calculate.";
+    return;
+  }
+
   result.textContent =
-    percentage + "% of " + number + " = " +
-    showNumber(percentage * number / 100);
+    percentage + "% of " + number + " = " + showNumber(answer);
 }
 
 function calculateSecond() {
@@ -458,8 +608,14 @@ function calculateSecond() {
     return;
   }
 
-  result.textContent =
-    showNumber(first / total * 100) + "%";
+  const answer = first / total * 100;
+
+  if (!Number.isFinite(answer)) {
+    result.textContent = "The result is too large to calculate.";
+    return;
+  }
+
+  result.textContent = showNumber(answer) + "%";
 }
 
 function calculateChange() {
@@ -487,6 +643,11 @@ function calculateChange() {
 
   const change =
     ((newNumber - oldNumber) / Math.abs(oldNumber)) * 100;
+
+  if (!Number.isFinite(change)) {
+    result.textContent = "The result is too large to calculate.";
+    return;
+  }
 
   if (change > 0) {
     result.textContent =
