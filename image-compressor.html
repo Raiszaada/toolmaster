@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Free Image Compressor Online – Reduce Image Size | ToolMaster</title>
-<meta name="description" content="Compress images online for free with ToolMaster. Reduce JPG, PNG and other supported image file sizes with adjustable quality. Preview and download compressed images instantly.">
+<title>Free Online Image Compressor – Compress JPG, PNG & More | ToolMaster</title>
+<meta name="description" content="Compress images online for free with ToolMaster. Reduce image file size, choose compression quality, preview results and download compressed JPG images directly in your browser.">
 <meta name="robots" content="index, follow">
 <meta name="author" content="ToolMaster">
 <meta name="theme-color" content="#14213d">
@@ -14,14 +14,14 @@
 <link rel="canonical" href="https://raiszaada.github.io/toolmaster/image-compressor.html">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Free Image Compressor Online | ToolMaster">
-<meta property="og:description" content="Reduce image file sizes online for free. Choose compression quality and download your image.">
+<meta property="og:title" content="Free Online Image Compressor | ToolMaster">
+<meta property="og:description" content="Reduce image file sizes online for free. Choose compression quality, preview your result and download your compressed image.">
 <meta property="og:url" content="https://raiszaada.github.io/toolmaster/image-compressor.html">
 <meta property="og:site_name" content="ToolMaster">
 
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Free Image Compressor | ToolMaster">
-<meta name="twitter:description" content="Compress images online for free with adjustable quality.">
+<meta name="twitter:title" content="Free Image Compressor Online | ToolMaster">
+<meta name="twitter:description" content="Compress images online for free with adjustable quality and browser-based processing.">
 
 <script type="application/ld+json">
 {
@@ -29,7 +29,7 @@
   "@type": "WebApplication",
   "name": "ToolMaster Image Compressor",
   "url": "https://raiszaada.github.io/toolmaster/image-compressor.html",
-  "description": "A free browser-based image compression tool for reducing image file sizes.",
+  "description": "A free browser-based image compression tool for reducing image file sizes with adjustable JPEG quality.",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Any",
   "offers": {
@@ -84,6 +84,7 @@ header p {
 
 h1, h2, h3 {
   color: #14213d;
+  line-height: 1.35;
 }
 
 h1 {
@@ -114,6 +115,12 @@ select {
   font-size: 15px;
 }
 
+input:focus,
+select:focus {
+  outline: 2px solid #0f766e;
+  border-color: #0f766e;
+}
+
 button {
   background: #0f766e;
   color: white;
@@ -133,6 +140,11 @@ button:hover {
 button:disabled {
   background: #879a99;
   cursor: not-allowed;
+}
+
+button:focus-visible {
+  outline: 3px solid #14213d;
+  outline-offset: 3px;
 }
 
 #preview {
@@ -177,20 +189,8 @@ a {
   color: #0f766e;
 }
 
-footer {
-  max-width: 850px;
-  margin: 20px auto;
-  padding: 20px;
-  text-align: center;
-  background: #14213d;
-  color: white;
-  border-radius: 12px;
-}
-
-footer a {
-  color: #8ee3d8;
-  text-decoration: none;
-  margin: 5px;
+a:hover {
+  color: #14213d;
 }
 
 .page-links {
@@ -206,6 +206,22 @@ footer a {
 
 .page-links li {
   margin: 7px 0;
+}
+
+footer {
+  max-width: 850px;
+  margin: 20px auto;
+  padding: 20px;
+  text-align: center;
+  background: #14213d;
+  color: white;
+  border-radius: 12px;
+}
+
+footer a {
+  color: #8ee3d8;
+  text-decoration: none;
+  margin: 5px;
 }
 
 @media (max-width: 600px) {
@@ -240,17 +256,19 @@ footer a {
 <h1>Free Online Image Compressor</h1>
 
 <p class="intro">
-Reduce your image file size quickly with ToolMaster's free online Image Compressor. Choose your preferred compression quality, preview the result and download your compressed image.
+Reduce image file sizes with ToolMaster's free online image compressor. Select an image, choose your preferred compression quality, preview the result and download your compressed JPEG image. The tool works directly in your browser without requiring an account or software installation.
 </p>
 
-<section class="compressor">
+<section class="compressor" aria-labelledby="compressor-heading">
 
-<h2>Compress Your Image</h2>
+<h2 id="compressor-heading">Compress Your Image Online</h2>
+
+<p>Select an image up to 20 MB and choose the quality level that suits your needs.</p>
 
 <label for="imageInput">Choose an Image:</label>
 <input type="file" id="imageInput" accept="image/jpeg,image/png,image/webp,image/gif,image/bmp,image/avif">
 
-<label for="quality">Compression Quality:</label>
+<label for="quality">Choose Compression Quality:</label>
 <select id="quality">
   <option value="0.9">High Quality</option>
   <option value="0.7" selected>Medium Quality</option>
@@ -272,62 +290,144 @@ Choose an image to get started. Maximum file size: 20 MB.
 </a>
 
 <div class="note">
-<strong>Privacy:</strong> Your selected image is processed directly in your browser. It is not uploaded to our server.
+<strong>Privacy:</strong> Your selected image is processed directly in your browser. It is not uploaded to our server by this tool.
 </div>
 
 </section>
 
 <section>
-<h2>How to Use the Image Compressor</h2>
+<h2>How to Compress an Image Online</h2>
+
+<p>Using this free image compressor is simple. Follow these steps:</p>
+
 <ol>
-<li>Click Choose an Image and select a picture.</li>
-<li>Select High, Medium or Small File Size quality.</li>
-<li>Click Compress Image.</li>
-<li>Preview your compressed image and check the file size.</li>
-<li>Click Download Compressed Image to save it.</li>
+<li>Click Choose an Image and select a picture from your device.</li>
+<li>Select High Quality, Medium Quality or Smaller File Size.</li>
+<li>Click the Compress Image button.</li>
+<li>Wait for the browser to process your image.</li>
+<li>Preview the compressed image and compare the original and new file sizes.</li>
+<li>Click Download Compressed Image to save the result.</li>
 </ol>
+
+<p>You can repeat the process with a different quality setting if you want to compare results.</p>
 </section>
 
 <section>
-<h2>Why Compress Images?</h2>
+<h2>Why Should You Compress Images?</h2>
+
 <p>
-Compressing images can reduce their file sizes, helping save storage space and making them easier to share. Smaller images may also help websites load faster, depending on how they are used.
+Large image files can take up significant storage space and may take longer to upload, share or display on a website. Image compression reduces the amount of data used by an image, making the resulting file easier to store and transfer.
 </p>
 
+<p>
+Smaller image files can also help improve website loading performance when appropriately optimized. This may be useful for bloggers, website owners, students, photographers and anyone who regularly shares pictures online.
+</p>
+
+<h3>Benefits of Image Compression</h3>
+
+<ul>
+<li>Reduce image file sizes and save storage space.</li>
+<li>Make images easier to share through websites and messaging services.</li>
+<li>Prepare smaller images for website uploads.</li>
+<li>Choose a compression quality based on your needs.</li>
+<li>Preview the result before downloading.</li>
+<li>Process images locally in your browser.</li>
+</ul>
+</section>
+
+<section>
 <h2>Supported Image Formats</h2>
+
 <p>
-This tool accepts common image formats such as JPG, PNG, WEBP, GIF, BMP and AVIF when supported by your browser. The compressed output is saved as JPEG. Transparent backgrounds will become solid because JPEG does not support transparency. Animated GIF files are converted into a still image.
+You can select common image formats such as JPG, JPEG, PNG, WEBP, GIF, BMP and AVIF when your browser supports decoding them. The output of this tool is JPEG.
 </p>
 
-<h2>Frequently Asked Questions</h2>
+<p>
+The output format matters because JPEG does not support transparent backgrounds. Transparent areas in PNG images are filled with white during processing. Animated GIF images are converted into a still image rather than retaining their animation.
+</p>
 
-<h3>1. Is this Image Compressor free?</h3>
-<p>Yes. ToolMaster's Image Compressor is free to use.</p>
+<h3>Understanding Compression Quality</h3>
 
-<h3>2. Does it work on mobile phones?</h3>
-<p>Yes. You can use it on supported mobile phones, tablets and computers.</p>
+<p>
+The quality setting controls the JPEG encoding quality used when creating the compressed image. A higher setting generally preserves more visual detail, while a lower setting can produce a smaller file with more visible quality loss.
+</p>
 
-<h3>3. Will image quality change?</h3>
-<p>Compression can reduce image quality. Choose High Quality if you want to preserve more detail.</p>
+<ul>
+<li><strong>High Quality:</strong> Uses a higher quality setting to preserve more image detail.</li>
+<li><strong>Medium Quality:</strong> Provides a middle option between image quality and file size.</li>
+<li><strong>Smaller File Size:</strong> Uses a lower quality setting to prioritize a smaller output.</li>
+</ul>
 
-<h3>4. Is my image uploaded to a server?</h3>
-<p>No. Image processing takes place locally in your browser.</p>
+<p>
+Actual file-size reduction depends on the original image, its dimensions, its format and its content. Sometimes the compressed JPEG may be larger than the original file, especially when the original image was already highly optimized.
+</p>
+</section>
 
-<h3>5. What is the maximum file size?</h3>
-<p>The maximum supported input file size is 20 MB.</p>
+<section>
+<h2>Is This Online Image Compressor Private?</h2>
+
+<p>
+Image processing takes place locally in your web browser using browser-based image tools. The selected image is not uploaded to a ToolMaster server by this page. This allows you to compress images without creating an account or sending the image to an external compression service.
+</p>
+
+<p>
+For privacy, always be careful when using shared devices. Downloaded images and browser previews may remain accessible on a device until you close or remove them.
+</p>
+</section>
+
+<section>
+<h2>Frequently Asked Questions About Image Compression</h2>
+
+<h3>1. Is the ToolMaster Image Compressor free?</h3>
+<p>Yes. ToolMaster's online image compressor is free to use. You do not need to purchase a subscription or create an account.</p>
+
+<h3>2. Does this image compressor work on mobile phones?</h3>
+<p>Yes. You can use it on supported smartphones, tablets and desktop computers through a modern web browser.</p>
+
+<h3>3. What is the maximum image file size?</h3>
+<p>The maximum supported input file size is 20 MB. Images larger than this limit cannot be processed by the tool.</p>
+
+<h3>4. Which image formats can I select?</h3>
+<p>The file picker accepts JPG, PNG, WEBP, GIF, BMP and AVIF. Actual support depends on whether your browser can decode the selected image.</p>
+
+<h3>5. What format will the compressed image use?</h3>
+<p>The compressed output is saved as a JPEG image, regardless of the original image format.</p>
+
+<h3>6. Will image quality change after compression?</h3>
+<p>Compression can reduce image quality. Choose High Quality if you want to preserve more visual detail. Lower quality settings may create smaller files but can introduce visible compression artifacts.</p>
+
+<h3>7. Is my image uploaded to a server?</h3>
+<p>No. Image processing takes place locally in your browser. This page does not upload the selected image to a ToolMaster server.</p>
+
+<h3>8. Can I compress a transparent PNG image?</h3>
+<p>Yes, but the output is JPEG, which does not support transparency. Transparent areas are filled with white in the resulting image.</p>
+
+<h3>9. Can I compress an animated GIF?</h3>
+<p>The tool can process a GIF when your browser supports it, but the output is a still JPEG image. The original animation will not be preserved.</p>
+
+<h3>10. Why is my compressed image larger than the original?</h3>
+<p>Some images are already optimized or use formats that are more efficient than JPEG for that particular image. Converting such an image to JPEG may increase its file size.</p>
+
+<h3>11. Does the tool reduce image dimensions?</h3>
+<p>Images with a width or height greater than 2000 pixels are resized proportionally so that neither dimension exceeds 2000 pixels. Smaller images retain their original dimensions.</p>
+
+<h3>12. Can I preview the compressed image before downloading?</h3>
+<p>Yes. The tool displays a preview of the compressed image and shows the original and compressed file sizes before you download it.</p>
 </section>
 
 <section class="page-links">
-<h2>Explore All ToolMaster Pages</h2>
-<p>Discover more free online tools and learn about ToolMaster.</p>
+<h2>Explore All Free ToolMaster Pages</h2>
+
+<p>Discover more free online tools for everyday tasks:</p>
+
 <ul>
-<li><a href="index.html">ToolMaster Home</a></li>
-<li><a href="word-counter.html">Word Counter</a></li>
+<li><a href="index.html">ToolMaster Home - All Free Tools</a></li>
+<li><a href="word-counter.html">Free Word Counter</a></li>
 <li><a href="age-calculator.html">Age Calculator</a></li>
 <li><a href="percentage-calculator.html">Percentage Calculator</a></li>
 <li><a href="password-generator.html">Password Generator</a></li>
 <li><a href="bmi-calculator.html">BMI Calculator</a></li>
-<li><a href="about.html">About Us</a></li>
+<li><a href="about.html">About ToolMaster</a></li>
 <li><a href="contact.html">Contact Us</a></li>
 <li><a href="privacy.html">Privacy Policy</a></li>
 <li><a href="disclaimer.html">Disclaimer</a></li>
@@ -360,6 +460,7 @@ function compressImage() {
 
   download.style.display = "none";
   preview.style.display = "none";
+  preview.removeAttribute("src");
   info.textContent = "";
 
   if (compressedUrl) {
